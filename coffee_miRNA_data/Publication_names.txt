@@ -1,0 +1,12 @@
+source_1: sRNAanno, Coffea arabica query
+source_2: sRNAanno, Coffea canephora query
+source_3: PmiREN, Coffea arabica query
+source_4: PmiREN, Coffea canephora query
+source_5: A genome-wide analysis of the RNA-guided silencing pathway in coffee reveals insights into its regulatory mechanisms
+source_6: Bioinformatics profiling and characterization of potentia micro RNAs and their targets in the genus Coffea
+source_7: Coffee-Derived Exosome-Like Nanoparticles: Are They the Secret Heroes?
+source_8: Detection of plant microRNAs in honey
+source_9: Genome-Wide Screening and Characterization of Non-Coding RNAs in Coffea canephora
+source_10: Identification of novel and conserved microRNAs in Coffea canephora and Coffea arabica
+source_11: In silico mining of novel microRNAs from coffee (Coffea arabica) using expressed sequence tags
+source_12: New Insights on Coffea miRNAs: Features and Evolutionary Conservation

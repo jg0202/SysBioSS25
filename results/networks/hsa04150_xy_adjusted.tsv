@@ -1,0 +1,128 @@
+source_id	source_name	source_type	source_x	source_y	target_id	target_name	target_type	target_x	target_y	relation_type	relation_subtypes
+8	IGF1R	gene	150.0	630.0	9	IRS1	gene	338.0	629.0	PPrel	activation
+97	SOS1	gene	338.0	598.0	16	HRAS	gene	338.0	561.0	PPrel	activation
+16	HRAS	gene	338.0	561.0	13	RAF1	gene	338.0	524.0	PPrel	activation
+12	PIK3	gene	486.0	629.0	48	C05981	compound	486.0	586.0	PCrel	activation
+48	C05981	compound	486.0	586.0	26	PDPK1	gene	486.0	544.0	PCrel	activation
+28	AKT3	gene	486.0	494.0	110	CHUK	gene	607.0	494.0	PPrel	activation
+219	STK11	gene	337.0	237.0	62	AMPK	gene	338.0	284.0	PPrel	activation, phosphorylation
+219	CAB39	gene	375.0	237.0	62	AMPK	gene	338.0	284.0	PPrel	activation, phosphorylation
+219	STRADB	gene	299.0	237.0	62	AMPK	gene	338.0	284.0	PPrel	activation, phosphorylation
+62	AMPK	gene	338.0	284.0	220	TSC1	gene	486.0	374.0	PPrel	activation, phosphorylation
+62	AMPK	gene	338.0	284.0	220	TBC1D7	gene	486.0	391.0	PPrel	activation, phosphorylation
+184	GSK3B	gene	338.0	349.0	220	TSC1	gene	486.0	374.0	PPrel	activation, phosphorylation
+184	GSK3B	gene	338.0	349.0	220	TBC1D7	gene	486.0	391.0	PPrel	activation, phosphorylation
+13	RAF1	gene	338.0	524.0	18	MAP2K1	gene	338.0	487.0	PPrel	activation, phosphorylation
+18	MAP2K1	gene	338.0	487.0	15	MAPK1	gene	338.0	450.0	PPrel	activation, phosphorylation
+15	MAPK1	gene	338.0	450.0	59	RPS6KA6	gene	338.0	413.0	PPrel	activation, phosphorylation
+26	PDPK1	gene	486.0	544.0	28	AKT3	gene	486.0	494.0	PPrel	activation, phosphorylation
+9	IRS1	gene	338.0	629.0	12	PIK3	gene	486.0	629.0	PPrel	activation, phosphorylation
+59	RPS6KA6	gene	338.0	413.0	220	TSC1	gene	486.0	374.0	PPrel	inhibition, phosphorylation
+59	RPS6KA6	gene	338.0	413.0	220	TBC1D7	gene	486.0	391.0	PPrel	inhibition, phosphorylation
+87	IKBKB	gene	338.0	381.0	220	TSC1	gene	486.0	374.0	PPrel	inhibition, phosphorylation
+87	IKBKB	gene	338.0	381.0	220	TBC1D7	gene	486.0	391.0	PPrel	inhibition, phosphorylation
+15	MAPK1	gene	338.0	450.0	220	TSC1	gene	486.0	374.0	PPrel	inhibition, phosphorylation
+15	MAPK1	gene	338.0	450.0	220	TBC1D7	gene	486.0	391.0	PPrel	inhibition, phosphorylation
+92	RPS6KB1	gene	338.0	673.0	9	IRS1	gene	338.0	629.0	PPrel	inhibition, phosphorylation
+23	PTEN	gene	547.0	587.0	48	C05981	compound	486.0	586.0	PCrel	inhibition, phosphorylation
+119	GRB10	gene	242.0	673.0	8	IGF1R	gene	150.0	630.0	PPrel	inhibition
+192	DVL1	gene	242.0	349.0	184	GSK3B	gene	338.0	349.0	PPrel	inhibition
+220	TSC1	gene	486.0	374.0	34	RHEB	gene	579.0	382.0	PPrel	inhibition
+220	TBC1D7	gene	486.0	391.0	34	RHEB	gene	579.0	382.0	PPrel	inhibition
+155	DEPTOR	gene	777.0	568.0	153	MTOR	gene	751.0	615.0	PPrel	inhibition
+141	DEPTOR	gene	777.0	338.0	140	MTOR	gene	751.0	385.0	PPrel	inhibition
+144	AKT1S1	gene	685.0	404.0	143	RPTOR	gene	685.0	466.0	PPrel	inhibition
+144	AKT1S1	gene	685.0	404.0	140	MTOR	gene	751.0	385.0	PPrel	inhibition
+28	AKT3	gene	486.0	494.0	144	AKT1S1	gene	685.0	404.0	PPrel	inhibition, phosphorylation
+99	NPRL2	gene	669.0	126.0	52	RRAGB	gene	685.0	206.0	PPrel	inhibition
+103	MIOS	gene	579.0	126.0	99	NPRL2	gene	669.0	126.0	PPrel	inhibition
+105	SESN2	gene	497.0	113.0	103	MIOS	gene	579.0	126.0	PPrel	inhibition
+102	SKP2	gene	748.0	154.0	52	RRAGB	gene	685.0	206.0	PPrel	inhibition, ubiquitination
+101	RNF152	gene	748.0	174.0	52	RRAGB	gene	685.0	206.0	PPrel	inhibition, ubiquitination
+38	RPS6KB1	gene	936.0	478.0	133	EIF4B	gene	1024.0	468.0	PPrel	activation, phosphorylation
+38	RPS6KB1	gene	936.0	478.0	83	RPS6	gene	1024.0	488.0	PPrel	activation, phosphorylation
+36	EIF4EBP1	gene	936.0	441.0	77	EIF4E	gene	1024.0	442.0	PPrel	inhibition
+28	AKT3	gene	486.0	494.0	220	TSC1	gene	486.0	374.0	PPrel	inhibition, phosphorylation
+28	AKT3	gene	486.0	494.0	220	TBC1D7	gene	486.0	391.0	PPrel	inhibition, phosphorylation
+71	DDIT4	gene	338.0	317.0	220	TSC1	gene	486.0	374.0	PPrel	activation
+71	DDIT4	gene	338.0	317.0	220	TBC1D7	gene	486.0	391.0	PPrel	activation
+140	MTOR	gene	751.0	385.0	198	CLIP1	gene	936.0	293.0	PPrel	activation, phosphorylation
+140	MTOR	gene	751.0	385.0	123	GRB10	gene	936.0	330.0	PPrel	activation, phosphorylation
+140	MTOR	gene	751.0	385.0	37	LPIN1	gene	936.0	367.0	PPrel	activation, phosphorylation
+140	MTOR	gene	751.0	385.0	38	RPS6KB1	gene	936.0	478.0	PPrel	activation, phosphorylation
+153	MTOR	gene	751.0	615.0	42	RHOA	gene	936.0	578.0	PPrel	activation, phosphorylation
+153	MTOR	gene	751.0	615.0	43	PRKCA	gene	936.0	614.0	PPrel	activation, phosphorylation
+153	MTOR	gene	751.0	615.0	44	SGK1	gene	936.0	650.0	PPrel	activation, phosphorylation
+140	MTOR	gene	751.0	385.0	80	ULK1	gene	936.0	404.0	PPrel	inhibition, phosphorylation
+140	MTOR	gene	751.0	385.0	36	EIF4EBP1	gene	936.0	441.0	PPrel	inhibition, phosphorylation
+62	AMPK	gene	338.0	284.0	140	MTOR	gene	751.0	385.0	PPrel	inhibition, phosphorylation
+34	RHEB	gene	579.0	382.0	140	MTOR	gene	751.0	385.0	PPrel	activation
+216	RRAGD	gene	685.0	223.0	140	MTOR	gene	751.0	385.0	PPrel	activation
+216	RRAGB	gene	685.0	206.0	140	MTOR	gene	751.0	385.0	PPrel	activation
+12	PIK3	gene	486.0	629.0	153	MTOR	gene	751.0	615.0	PPrel	activation, phosphorylation
+110	CHUK	gene	607.0	494.0	140	MTOR	gene	751.0	385.0	PPrel	activation, phosphorylation
+110	CHUK	gene	607.0	494.0	153	MTOR	gene	751.0	615.0	PPrel	activation, phosphorylation
+210	CASTOR1	gene	497.0	137.0	103	MIOS	gene	579.0	126.0	PPrel	inhibition
+210	CASTOR1	gene	497.0	137.0	209	CASTOR2	gene	497.0	161.0	PPrel	binding/association
+52	RRAGB	gene	685.0	206.0	53	RRAGD	gene	685.0	223.0	PPrel	binding/association
+126	FNIP2	gene	579.0	233.0	125	FLCN	gene	579.0	250.0	PPrel	binding/association
+188	FZD10	gene	150.0	340.0	191	LRP6	gene	150.0	357.0	PPrel	binding/association
+140	MTOR	gene	751.0	385.0	142	MLST8	gene	839.0	466.0	PPrel	binding/association
+140	MTOR	gene	751.0	385.0	150	TELO2	gene	787.0	466.0	PPrel	binding/association
+140	MTOR	gene	751.0	385.0	143	RPTOR	gene	685.0	466.0	PPrel	binding/association
+140	MTOR	gene	751.0	385.0	149	TTI1	gene	737.0	466.0	PPrel	binding/association
+153	MTOR	gene	751.0	615.0	156	MLST8	gene	839.0	697.0	PPrel	binding/association
+153	MTOR	gene	751.0	615.0	162	TELO2	gene	787.0	697.0	PPrel	binding/association
+153	MTOR	gene	751.0	615.0	161	TTI1	gene	737.0	697.0	PPrel	binding/association
+153	MTOR	gene	751.0	615.0	157	RICTOR	gene	685.0	667.0	PPrel	binding/association
+157	RICTOR	gene	685.0	667.0	158	MAPKAP1	gene	685.0	697.0	PPrel	binding/association
+157	RICTOR	gene	685.0	667.0	154	PRR5	gene	685.0	636.0	PPrel	binding/association
+162	TELO2	gene	787.0	697.0	161	TTI1	gene	737.0	697.0	PPrel	binding/association
+150	TELO2	gene	787.0	466.0	149	TTI1	gene	737.0	466.0	PPrel	binding/association
+108	SLC38A9	gene	360.0	172.0	109	LAMTOR5	gene	579.0	183.0	PPrel	activation
+107	ATP6V1FP2...	gene	360.0	193.0	109	LAMTOR5	gene	579.0	183.0	PPrel	activation
+109	LAMTOR5	gene	579.0	183.0	216	RRAGD	gene	685.0	223.0	PPrel	activation
+109	LAMTOR5	gene	579.0	183.0	216	RRAGB	gene	685.0	206.0	PPrel	activation
+217	FNIP2	gene	579.0	233.0	216	RRAGD	gene	685.0	223.0	PPrel	activation
+217	FNIP2	gene	579.0	233.0	216	RRAGB	gene	685.0	206.0	PPrel	activation
+217	FLCN	gene	579.0	250.0	216	RRAGD	gene	685.0	223.0	PPrel	activation
+217	FLCN	gene	579.0	250.0	216	RRAGB	gene	685.0	206.0	PPrel	activation
+187	WNT16...	gene	67.0	349.0	218	LRP6	gene	150.0	357.0	PPrel	activation
+187	WNT16...	gene	67.0	349.0	218	FZD10	gene	150.0	340.0	PPrel	activation
+218	LRP6	gene	150.0	357.0	192	DVL1	gene	242.0	349.0	PPrel	activation
+218	FZD10	gene	150.0	340.0	192	DVL1	gene	242.0	349.0	PPrel	activation
+63	C00020	compound	242.0	284.0	62	AMPK	gene	338.0	284.0	PCrel	activation
+85	TNF	gene	67.0	381.0	90	TNFRSF1A	gene	150.0	381.0	PPrel	activation
+90	TNFRSF1A	gene	150.0	381.0	87	IKBKB	gene	338.0	381.0	PPrel	activation
+115	IGF1	gene	67.0	630.0	8	IGF1R	gene	150.0	630.0	PPrel	activation
+8	IGF1R	gene	150.0	630.0	70	GRB2	gene	241.0	598.0	PPrel	activation
+70	GRB2	gene	241.0	598.0	97	SOS1	gene	338.0	598.0	PPrel	activation
+hsa-miR-654-5p_GRB2	miR-654-5p	miRNA	241.0	548.0	70	GRB2	gene	241.0	598.0	miprel	inhibition
+hsa-miR-107_IGF1R	miR-107	miRNA	220.0	700.0	8	IGF1R	gene	150.0	630.0	miprel	inhibition
+hsa-miR-338-3p_IGF1R	miR-338-3p	miRNA	150.0	700.0	8	IGF1R	gene	150.0	630.0	miprel	inhibition
+hsa-miR-484_IGF1R	miR-484	miRNA	80.0	700.0	8	IGF1R	gene	150.0	630.0	miprel	inhibition
+hsa-miR-507_RPS6KB1	miR-507	miRNA	936.0	528.0	38	RPS6KB1	gene	936.0	478.0	miprel	inhibition
+hsa-miR-107_EIF4B	miR-107	miRNA	1094.0	468.0	133	EIF4B	gene	1024.0	468.0	miprel	inhibition
+hsa-miR-484_EIF4B	miR-484	miRNA	1094.0	498.0	133	EIF4B	gene	1024.0	468.0	miprel	inhibition
+hsa-miR-20a-3p_PTEN	miR-20a-3p	miRNA	617.0	577.0	23	PTEN	gene	547.0	587.0	miprel	inhibition
+hsa-miR-4473_PTEN	miR-4473	miRNA	617.0	597.0	23	PTEN	gene	547.0	587.0	miprel	inhibition
+hsa-miR-103a-3p_CAB39	miR-103a-3p	miRNA	453.0	237.0	219	CAB39	gene	375.0	237.0	miprel	inhibition
+hsa-miR-107_CAB39	miR-107	miRNA	453.0	257.0	219	CAB39	gene	375.0	237.0	miprel	inhibition
+hsa-miR-455-5p_CAB39	miR-455-5p	miRNA	453.0	217.0	219	CAB39	gene	375.0	237.0	miprel	inhibition
+hsa-miR-455-5p_RAF1	miR-455-5p	miRNA	408.0	524.0	13	RAF1	gene	338.0	524.0	miprel	inhibition
+hsa-miR-107_IKBKB	miR-107	miRNA	268.0	431.0	87	IKBKB	gene	338.0	381.0	miprel	inhibition
+hsa-miR-338-3p_ULK1	miR-338-3p	miRNA	1006.0	404.0	80	ULK1	gene	936.0	404.0	miprel	inhibition
+hsa-miR-484_ULK1	miR-484	miRNA	1006.0	367.0	80	ULK1	gene	936.0	404.0	miprel	inhibition
+hsa-miR-107_GRB10	miR-107	miRNA	1006.0	330.0	123	GRB10	gene	936.0	330.0	miprel	inhibition
+hsa-miR-484_GRB10	miR-484	miRNA	1006.0	367.0	123	GRB10	gene	936.0	330.0	miprel	inhibition
+hsa-miR-507_GRB10	miR-507	miRNA	1006.0	290.0	123	GRB10	gene	936.0	330.0	miprel	inhibition
+hsa-miR-103a-3p_CLIP1	miR-103a-3p	miRNA	936.0	243.0	198	CLIP1	gene	936.0	293.0	miprel	inhibition
+hsa-miR-107_CLIP1	miR-107	miRNA	866.0	293.0	198	CLIP1	gene	936.0	293.0	miprel	inhibition
+hsa-miR-3170_RRAGD	miR-3170	miRNA	755.0	223.0	53	RRAGD	gene	685.0	223.0	miprel	inhibition
+hsa-miR-484_RRAGD	miR-484	miRNA	755.0	253.0	53	RRAGD	gene	685.0	223.0	miprel	inhibition
+hsa-miR-484_RHEB	miR-484	miRNA	579.0	422.0	34	RHEB	gene	579.0	382.0	miprel	inhibition
+hsa-miR-338-3p_SKP2	miR-338-3p	miRNA	818.0	154.0	102	SKP2	gene	748.0	154.0	miprel	inhibition
+hsa-miR-107_IRS1	miR-107	miRNA	408.0	679.0	9	IRS1	gene	338.0	629.0	miprel	inhibition
+hsa-miR-3170_PDPK1	miR-3170	miRNA	556.0	544.0	26	PDPK1	gene	486.0	544.0	miprel	inhibition
+hsa-miR-3170_HRAS	miR-3170	miRNA	408.0	561.0	16	HRAS	gene	338.0	561.0	miprel	inhibition
+hsa-miR-484_LPIN1	miR-484	miRNA	1006.0	367.0	37	LPIN1	gene	936.0	367.0	miprel	inhibition

@@ -1,0 +1,712 @@
+sequence	ID	seed	seed_number	source_1	source_2	source_3	source_4	source_5	source_6	source_7	source_8	source_9	source_10	source_11	source_12
+AAAACGUGUCUGAAAACUUUAGCC	miRNA_608	AAACGUG	1	-	-	-	-	-	-	-	-	cca-mirseq_1	-	-	-
+GAAACUGUCUUGGUAUUCUAAAGC	miRNA_551	AAACUGU	2	-	-	-	-	-	-	-	-	cca-mirseq_84	-	-	-
+AAAAGACGGGGCAAGCGAUUGUGG	miRNA_660	AAAGACG	3	-	-	-	-	-	-	-	-	cca-mirseq_2	-	-	-
+UAAAGAUCUGCUAGUGUUUGG	miRNA_598	AAAGAUC	4	-	-	-	-	-	-	-	-	cca-mirseq_97	-	-	-
+CAAAGGGAUCGCAUUGAUCCU	miRNA_251	AAAGGGA	5	-	-	-	-	cca-mir393a-5p	-	-	-	-	-	-	-
+GAAAGGUGUUGUGUUUGUGAG	miRNA_491	AAAGGUG	6	-	-	-	-	-	car-mir2108	-	-	-	-	-	-
+AAAAGUCACCUGUGACAGACA	miRNA_109	AAAGUCA	7	car-mirn3-novel	-	-	-	-	-	-	-	-	-	-	-
+AAAAUCGGACCGUUAAUUGAACCG	miRNA_652	AAAUCGG	8	-	-	-	-	-	-	-	-	cca-mirseq_3	-	-	-
+UAAAUGUGAUGGAAUUAGGGGU	miRNA_312	AAAUGUG	9	-	-	-	-	cca-mir5210-5p	-	-	-	-	-	-	-
+UAACAAGAGUGGGAGAACCUUCUU	miRNA_452	AACAAGA	10	-	-	-	-	-	cca-mir4364	-	-	-	-	-	-
+AAACAUGAAAGUUGUAGAGAAUGG	miRNA_638	AACAUGA	11	-	-	-	-	-	-	-	-	cca-mirseq_4	-	-	-
+UAACCCAGUCUUCCACCCCAG	miRNA_172	AACCCAG	12	-	-	car-mirn5548	-	-	-	-	-	-	-	-	-
+AAACCCUUGGCUGUCUGAGCACA	miRNA_644	AACCCUU	13	-	-	-	-	-	-	-	-	cca-mirseq_5	-	-	-
+UAACGGUGAUGAUGAGGAUGA	miRNA_619	AACGGUG	14	-	-	-	-	-	-	-	-	cca-mir414	-	-	-
+AAACUCAGGAUGGAUAGCGCC	miRNA_247	AACUCAG	15	-	-	-	-	cca-mir390a-1-5p	-	-	-	-	-	-	car-mir390a1-5p
+AAACUCGAACUCGAGCUCGACGAG	miRNA_606	AACUCGA	16	-	-	-	-	-	-	-	-	cca-mirseq_6	-	-	-
+CAAGACGGAGUUGAUUUGGCAAUU	miRNA_576	AAGACGG	17	-	-	-	-	-	-	-	-	cca-mirseq_72	-	-	-
+CAAGAGACUAAUUUGGAAGUG	miRNA_589	AAGAGAC	18	-	-	-	-	-	-	-	-	cca-mirseq_73	-	-	-
+AAAGAGUGUGAGAACCCGUAAAAA	miRNA_517	AAGAGUG	19	-	-	-	-	-	-	-	-	cca-mirseq_7	-	-	-
+GAAGAUGAAUGAUGAUGAUGGUGA	miRNA_458	AAGAUGA	20	-	-	-	-	-	car-mir5380	-	-	-	-	-	-
+GAAGCUAGUGAAUUUGCUUCCA	miRNA_481	AAGCUAG	21	-	-	-	-	-	car-mir417	-	-	-	-	-	-
+AAAGCUCGUACUUAUAUAAGCACG	miRNA_545	AAGCUCG	22	-	-	-	-	-	-	-	-	cca-mirseq_8	-	-	-
+AAAGGACCAGGAUUCGAAUCC	miRNA_107	AAGGACC	23	car-mirn11-novel	-	-	-	-	-	-	-	-	-	-	-
+AAAGUUCAGUCUUCAAAAUGUC	miRNA_401	AAGUUCA	24	-	-	-	-	cca-mir2669a-5p	-	-	-	-	-	-	-
+AAAGUUCAGAUUUGUGAAGUU	miRNA_488	AAGUUCA	24	-	-	-	-	-	car-mir1888	-	-	-	-	-	-
+AAAGUUGUAGCCCUUUGAGUUAGC	miRNA_577	AAGUUGU	25	-	-	-	-	-	-	-	-	cca-mirseq_9	-	-	-
+GAAGUUUUGGGAAUGGGCUGCU	miRNA_302	AAGUUUU	26	-	-	-	-	cca-mir482a-2-5p	-	-	-	-	-	-	-
+CAAUAAGACCAUGAGAUUUGACAG	miRNA_370	AAUAAGA	27	-	-	-	-	cca-mir1520e-5p	-	-	-	-	-	-	-
+CAAUAAUCCAAGUUUUCUGAUGC	miRNA_560	AAUAAUC	28	-	-	-	-	-	-	-	-	cca-mirseq_74	-	-	-
+GAAUAGAUUUAUGGAUUGUAACUU	miRNA_553	AAUAGAU	29	-	-	-	-	-	-	-	-	cca-mirseq_85	-	-	-
+AAAUCCAAUUUUGAUUGUUUAA	miRNA_239	AAUCCAA	30	-	-	-	-	cca-mir4246-5p	-	-	-	-	-	-	-
+UAAUCGAACUCUGGAUGGCAG	miRNA_599	AAUCGAA	31	-	-	-	-	-	-	-	-	cca-mirseq_98	-	-	-
+UAAUCGUUCUUUGCAAAUUC	miRNA_482	AAUCGUU	32	-	-	-	-	-	cca-mir476	-	-	-	-	-	-
+UAAUCUGCAUCCUGAGGUUCU	miRNA_492	AAUCUGC	33	-	-	-	-	-	car-mir2111	-	-	-	-	-	-
+UAAUCUGCAUCCUGAGGUUU	miRNA_201	AAUCUGC	33	-	-	-	cca-mir2111a	-	-	-	-	cca-mir2111	-	-	-
+UAAUCUGCAUCCUGAGGUUUA	miRNA_27	AAUCUGC	33	car-mir2111a-probable, car-mir2111b-probable, car-mir2111c-probable, car-mir2111d-probable	-	car-mir2111a, car-mir2111b	-	cca-mir2111-5p	-	-	-	-	car-mir2111, cca-mir2111	-	-
+AAAUGCUGUCCGAUCUUUGAAAGC	miRNA_609	AAUGCUG	34	-	-	-	-	-	-	-	-	cca-mirseq_10	-	-	-
+AAAUGCUUGAUUAAUGUUGUU	miRNA_216	AAUGCUU	35	-	-	-	-	cca-mir2592s-1-3p, cca-mir2592s-2-3p	-	-	-	-	-	-	-
+AAAUGGAUUAAUUGGGUUUGAUGG	miRNA_612	AAUGGAU	36	-	-	-	-	-	-	-	-	cca-mirseq_11	-	-	-
+AAAUGUGAUCACGGAAAACGACA	miRNA_520	AAUGUGA	37	-	-	-	-	-	-	-	-	cca-mirseq_12	-	-	-
+AAAUGUGAUCACGGAAAACGACGU	miRNA_526	AAUGUGA	37	-	-	-	-	-	-	-	-	cca-mirseq_13	-	-	-
+GAAUUCCUUCUCCUCUCCUUU	miRNA_512	AAUUCCU	38	-	-	-	-	-	-	-	car-mir159c	-	-	-	-
+UAAUUGAACCGCACCAAUAUC	miRNA_433	AAUUGAA	39	-	-	-	-	cca-mir171b-1-3p	-	-	-	-	-	-	-
+GAAUUGAUUCUGUUUGGAGACAUU	miRNA_313	AAUUGAU	40	-	-	-	-	cca-mir5272f-3p	-	-	-	-	-	-	-
+AACAACUUUUGCUACAGGAACCCC	miRNA_540	ACAACUU	41	-	-	-	-	-	-	-	-	cca-mirseq_14	-	-	-
+AACAAGCUCUUCUUCAAUUCAAG	miRNA_585	ACAAGCU	42	-	-	-	-	-	-	-	-	cca-mirseq_15	-	-	-
+AACAAGGAGUAAUACCUGAACGUG	miRNA_539	ACAAGGA	43	-	-	-	-	-	-	-	-	cca-mirseq_16	-	-	-
+AACAGGACUAUCAAAGUGGGACA	miRNA_658	ACAGGAC	44	-	-	-	-	-	-	-	-	cca-mirseq_17	-	-	-
+GACCGAUAUGCCGAGACCGAUGUG	miRNA_554	ACCGAUA	45	-	-	-	-	-	-	-	-	cca-mirseq_86	-	-	-
+GACGAUUUUUUAAGAUAUGACUAC	miRNA_323	ACGAUUU	46	-	-	-	-	cca-mir6142-5p	-	-	-	-	-	-	-
+CACGCAGGAGAGAUGGCGCCUA	miRNA_542	ACGCAGG	47	-	-	-	-	-	-	-	-	cca-mir362, cca-mir391	-	-	-
+AACGCUGAUAAUGUAUACACUGUC	miRNA_586	ACGCUGA	48	-	-	-	-	-	-	-	-	cca-mirseq_18	-	-	-
+AACGGAUCUUCUGUCCCACACUUU	miRNA_659	ACGGAUC	49	-	-	-	-	-	-	-	-	cca-mirseq_19	-	-	-
+CACGUGCCCUGCUUCUCCAAC	miRNA_359	ACGUGCC	50	-	-	-	-	cca-mir164c-3p	-	-	-	-	-	-	-
+CACGUGCUCCCCUUCUCCAAC	miRNA_376	ACGUGCU	51	-	-	-	-	cca-mir164-3-3p	-	-	-	-	-	-	-
+AACUACUCCCUCCGUCUCAUA	miRNA_366	ACUACUC	52	-	-	-	-	cca-mir1127-2-5p	-	-	-	-	-	-	-
+UACUACUCCCUCCGUCCCACU	miRNA_222	ACUACUC	52	-	-	-	-	cca-mir1128-1-5p, cca-mir1128-2-3p	-	-	-	-	-	-	-
+AACUACUCCCUCCGUCCCGUU	miRNA_365	ACUACUC	52	-	-	-	-	cca-mir1127-1-3p	-	-	-	-	-	-	-
+UACUACUCCCUCCGUCCCAUU	miRNA_223	ACUACUC	52	-	-	-	-	cca-mir1128-3-3p, cca-mir1128-4-5p	-	-	-	-	-	-	-
+GACUAGGACCAAAGUAUUUCC	miRNA_397	ACUAGGA	53	-	-	-	-	cca-mir2592-2-5p	-	-	-	-	-	-	-
+CACUCUCCCUCAAGGGCUUCCGA	miRNA_524	ACUCUCC	54	-	-	-	-	-	-	-	-	cca-mir477	-	-	-
+GACUGAAGAAAGCUCCCUCGUA	miRNA_546	ACUGAAG	55	-	-	-	-	-	-	-	-	cca-mir319-1-3p	-	-	-
+GAGAAGCUCUUGGGGGAGUAUUGA	miRNA_88	AGAAGCU	56	car-mir477a-probable	-	-	-	-	-	-	-	-	-	-	-
+GAGAGAUCUCGCUUGGCAUACUCG	miRNA_556	AGAGAUC	57	-	-	-	-	-	-	-	-	cca-mirseq_87	-	-	-
+AAGAGUGAGCUUUGAUAUGGGAGC	miRNA_587	AGAGUGA	58	-	-	-	-	-	-	-	-	cca-mirseq_20	-	-	-
+UAGAGUUCCCCUGACCGCUUCA	miRNA_549	AGAGUUC	59	-	-	-	-	-	-	-	-	cca-mir395-4-5p	-	-	-
+CAGCAUCAUCAAGAUUCCCA	miRNA_444	AGCAUCA	60	-	-	-	-	cca-mir172-3-5p	-	-	-	-	-	-	-
+CAGCCAAGGAUGACUUGCCGA	miRNA_349	AGCCAAG	61	-	-	-	-	cca-mir169-2-5p	-	-	-	-	car-mir169b, cca-mir169b	-	cca-mir169a-5p
+AAGCCAAGGAUCGGUUGCCUC	miRNA_351	AGCCAAG	61	-	-	-	-	cca-mir169-4-3p	-	-	-	-	-	-	-
+CAGCCAAGGAUGACUU	miRNA_352	AGCCAAG	61	-	-	-	-	cca-mir169a-3p	-	-	-	-	-	-	-
+CAGCCAAGGAUGACUUGCCGG	miRNA_212	AGCCAAG	61	-	-	-	-	cca-mir169-1-5p, cca-mir169-3-5p	-	-	-	-	car-mir169a, cca-mir169a	-	cca-mir3169b-5p
+UAGCCAAGGAUGGCUUGCCUCU	miRNA_354	AGCCAAG	61	-	-	-	-	cca-mir169e-5p	-	-	-	-	-	-	-
+AAGCCAAGGAUGACUUGCCUA	miRNA_356	AGCCAAG	61	-	-	-	-	cca-mir169f-2-5p	-	-	-	-	-	-	cca-mir169f-5p
+UAGCCAAGGAUGACUUGCCUGC	miRNA_357	AGCCAAG	61	-	-	-	-	cca-mir169g-5p	-	-	-	-	-	-	-
+UAGCCAAGGAUGACUUGCCUA	miRNA_355	AGCCAAG	61	-	-	-	-	cca-mir169f-1-5p	-	-	-	-	-	-	-
+UAGCCAAGGAGACUUCCUGG	miRNA_600	AGCCAAG	61	-	-	-	-	-	-	-	-	cca-mir169-5p	-	-	-
+CAGCCAGGGAUGACUUGCCGA	miRNA_74	AGCCAGG	62	car-mir169a-probable, car-mir169b-probable	-	car-mir169a, car-mir169b	-	-	-	-	-	cca-mir169	-	-	-
+AAGCGACGAUAGCUAUGAGUAUGU	miRNA_661	AGCGACG	63	-	-	-	-	-	-	-	-	cca-mirseq_21	-	-	-
+UAGCGAUUCUCCUUUGUCAAGA	miRNA_102	AGCGAUU	64	car-mir399b-known	-	-	cca-mirn37	-	-	-	-	cca-mirseq_99	-	-	-
+AAGCUCAGGAGGGAUAGCGCC	miRNA_166	AGCUCAG	65	-	-	car-mir390a, car-mir390b	cca-mir390a, cca-mir390b, cca-mir390c	cca-mir390-5p	-	-	-	cca-mir390	car-mir390a, cca-mir390a	car-mir390b	car-mir390a2-5p
+AAGCUCAGGAUGGAUAGCGCU	miRNA_249	AGCUCAG	65	-	-	-	-	cca-mir390a-2-5p	-	-	-	-	-	-	-
+GAGCUCCUUGAAGUCCAAUAG	miRNA_40	AGCUCCU	66	car-mir159a-known, car-mir159b-known, car-mir159c-known	-	-	-	cca-mir159a-5p	-	-	-	-	-	-	car-mir159a-5p
+GAGCUCUCUCCAGUCCAGUC	miRNA_410	AGCUCUC	67	-	-	-	-	cca-mir319a-2-5p	-	-	-	-	-	-	-
+AAGCUCUGAUACCAACUGUGACGG	miRNA_662	AGCUCUG	68	-	-	-	-	-	-	-	-	cca-mirseq_22	-	-	-
+UAGCUGCCGACUCAUUCAUUCA	miRNA_707	AGCUGCC	69	-	-	-	-	-	-	-	-	-	-	-	car-mir319b-5p
+GAGCUUUCUUCAGUCCACUCA	miRNA_407	AGCUUUC	70	-	-	-	-	cca-mir319-1-5p	-	-	-	-	-	-	-
+GAGGAAAGUGGAGUGUUGGGUU	miRNA_326	AGGAAAG	71	-	-	-	-	cca-mir6253-3p	-	-	-	-	-	-	-
+GAGGAACUAUAUUGGGGUACA	miRNA_137	AGGAACU	72	-	cca-mirn5-novel	-	-	-	-	-	-	-	-	-	-
+AAGGACAUUCUGUCAUUAGACCAC	miRNA_663	AGGACAU	73	-	-	-	-	-	-	-	-	cca-mirseq_23	-	-	-
+AAGGAUCCUAUCGGACGUCCGAAG	miRNA_664	AGGAUCC	74	-	-	-	-	-	-	-	-	cca-mirseq_24	-	-	-
+AAGGCAAAUACUCCUUUGGC	miRNA_174	AGGCAAA	75	-	-	car-mirn5543	-	-	-	-	-	-	-	-	-
+GAGGCGCUUGGGGAGAGUGGA	miRNA_226	AGGCGCU	76	-	-	-	-	cca-mir477i-2-3p	-	-	-	-	-	-	-
+CAGGGAAGAGGCAGUGCACGG	miRNA_234	AGGGAAG	77	-	-	-	-	cca-mir408-5p	-	-	-	-	-	-	-
+AAGGGACAAAAAUGGAGGAAGA	miRNA_300	AGGGACA	78	-	-	-	-	cca-mir6462c-5p	-	-	-	-	-	-	-
+UAGGGACUAAAUUGAUGAAAA	miRNA_322	AGGGACU	79	-	-	-	-	cca-mir5741a-1-3p	-	-	-	-	-	-	-
+UAGGGACUAAACUGAUAGUUG	miRNA_217	AGGGACU	79	-	-	-	-	cca-mir5741a-2-3p, cca-mir5741a-3p	-	-	-	-	-	-	-
+AAGGGAGCUCCCUUCAGUCCA	miRNA_591	AGGGAGC	80	-	-	-	-	-	-	-	-	cca-mir319-1-5p	-	-	-
+CAGGGCAAUUCUCCUUUGGCA	miRNA_231	AGGGCAA	81	-	-	-	-	cca-mir399-5-5p	-	-	-	-	-	-	-
+CAGGGCCGUUCUCCUUUGGCA	miRNA_227	AGGGCCG	82	-	-	-	-	cca-mir399-3-5p	-	-	-	-	-	-	-
+GAGGGGAGUGGCUGGGGA	miRNA_498	AGGGGAG	83	-	-	-	-	-	-	novel_14	-	-	-	-	-
+GAGUAAUUCGAACUUGAUAAGG	miRNA_396	AGUAAUU	84	-	-	-	-	cca-mir2592-1-5p	-	-	-	-	-	-	-
+AAGUGACGUGAGAGACCGGACGGG	miRNA_665	AGUGACG	85	-	-	-	-	-	-	-	-	cca-mirseq_25	-	-	-
+AAGUGCUGUCCGAACUUUGAAGGG	miRNA_516	AGUGCUG	86	-	-	-	-	-	-	-	-	cca-mirseq_27	-	-	-
+AAGUGCUGAAUUGAGUUAUCAAAC	miRNA_666	AGUGCUG	86	-	-	-	-	-	-	-	-	cca-mirseq_26	-	-	-
+CAGUGUAUACACUAUCACCA	miRNA_139	AGUGUAU	87	-	cca-mirn2-novel	-	-	-	-	-	-	-	-	-	-
+AAGUGUUUGGGGGAACUCCCGG	miRNA_667	AGUGUUU	88	-	-	-	-	-	-	-	-	cca-mir395-4-3p	-	-	-
+AAGUUAUGAACAUAAAAAAUG	miRNA_284	AGUUAUG	89	-	-	-	-	cca-mir821b-5p	-	-	-	-	-	-	-
+AAGUUCAUGGGUGAUCAGUUC	miRNA_121	AGUUCAU	90	-	cca-mirn1-novel	-	-	-	-	-	-	-	-	-	-
+AAGUUGGAUGCUUAUGAUAUAUAU	miRNA_213	AGUUGGA	91	-	-	-	-	cca-mir7982a-1-5p, cca-mir7982a-2-5p	-	-	-	-	-	-	-
+GAGUUUGACCGAAUUCGAGUC	miRNA_328	AGUUUGA	92	-	-	-	-	cca-mir6440b-5p	-	-	-	-	-	-	-
+AAUAAAUUCUAUUAGUAGACAUGU	miRNA_653	AUAAAUU	93	-	-	-	-	-	-	-	-	cca-mirseq_28	-	-	-
+GAUAAGUCAAGUAGAUCUAU	miRNA_183	AUAAGUC	94	-	-	-	cca-mirn2, cca-mirn4, cca-mirn5	-	-	-	-	-	-	-	-
+GAUAGAUAUAUCUUCAAGAAU	miRNA_486	AUAGAUA	95	-	-	-	-	-	car-mir861	-	-	-	-	-	-
+CAUAGCGAUUCUCCUUUGUCA	miRNA_245	AUAGCGA	96	-	-	-	-	cca-mir399-1-5p	-	-	-	-	-	-	-
+GAUAGGGGUCGAACCGGAUGACGU	miRNA_557	AUAGGGG	97	-	-	-	-	-	-	-	-	cca-mirseq_88	-	-	-
+AAUAUACUGAGAAAUGAGCCU	miRNA_128	AUAUACU	98	-	cca-mirn10-novel	-	-	-	-	-	-	cca-mirseq_29	car-mir-seq-2*, cca-mir-seq-2*	-	-
+AAUAUCGGCCGAGUCAGAACGAGU	miRNA_651	AUAUCGG	99	-	-	-	-	-	-	-	-	cca-mirseq_30	-	-	-
+GAUAUUGACGCGGCUCAAUC	miRNA_437	AUAUUGA	100	-	-	-	-	cca-mir171b-2-5p	-	-	-	-	-	-	-
+GAUAUUGGCACGGCUCAAUCA	miRNA_423	AUAUUGG	101	-	-	-	-	cca-mir171-2-3p	-	-	-	-	-	-	-
+GAUAUUGGCGCGGCUCAAUC	miRNA_219	AUAUUGG	101	-	-	-	-	cca-mir171-11-5p, cca-mir171-6-5p	-	-	-	-	-	-	-
+GAUAUUGGCACGGCUCAAUC	miRNA_424	AUAUUGG	101	-	-	-	-	cca-mir171-2-5p	-	-	-	-	-	-	-
+GAUAUUGGCACGGCUCAAUCAA	miRNA_602	AUAUUGG	101	-	-	-	-	-	-	-	-	cca-mir171-1-5p	-	-	-
+CAUCAACGCUGCACUCAAUGA	miRNA_264	AUCAACG	102	-	-	-	-	cca-mir397a-3-3p	-	-	-	-	-	-	-
+CAUCAAUGAAAAGUAUUAUUGU	miRNA_390	AUCAAUG	103	-	-	-	-	cca-mir1885a-3p	-	-	-	-	-	-	-
+AAUCACUUGAGAUGCUGGACU	miRNA_206	AUCACUU	104	-	-	-	cca-mirn9	-	-	-	-	-	-	-	-
+UAUCAGUUGGCAUCAGAGCU	miRNA_625	AUCAGUU	105	-	-	-	-	-	-	-	-	cca-mir829	-	-	-
+GAUCAUGUGGUAGCUUCACC	miRNA_336	AUCAUGU	106	-	-	-	-	cca-mir167-3-5p	-	-	-	-	-	-	-
+AAUCGACUUAGAAUGCUUAAUGGU	miRNA_221	AUCGACU	107	-	-	-	-	cca-mir4342-1-3p, cca-mir4342-2-5p	-	-	-	-	-	-	-
+GAUCUAGGUUCGUAUGCAAAC	miRNA_56	AUCUAGG	108	car-mir6149a-known, car-mir6149b-known	-	-	-	-	-	-	-	-	-	-	-
+AAUCUAGUUAUUGCCAUGUAGACU	miRNA_537	AUCUAGU	109	-	-	-	-	-	-	-	-	cca-mirseq_31	-	-	-
+GAUCUGAUCAAGGAUUUAGAGGUG	miRNA_558	AUCUGAU	110	-	-	-	-	-	-	-	-	cca-mirseq_89	-	-	-
+CAUCUUCCUCUUCCUCUUCCUC	miRNA_686	AUCUUCC	111	-	-	-	-	-	-	-	-	-	-	car-mir2673a	-
+GAUCUUGCGGUAGCCUCACGA	miRNA_335	AUCUUGC	112	-	-	-	-	cca-mir167-5-3p	-	-	-	-	-	-	-
+GAUCUUUUGAGAGGCUUCCGC	miRNA_494	AUCUUUU	113	-	-	-	-	-	car-mir2938	-	-	-	-	-	-
+GAUGAAGAAGUGCAAGGAAGAA	miRNA_703	AUGAAGA	114	-	-	-	-	-	-	-	-	-	-	-	cca-mir5293-5p
+AAUGAAGUUUGAUCCAAGAUC	miRNA_84	AUGAAGU	115	car-mir166a-known, car-mir166b-known	-	-	-	cca-mir166-4-5p	-	-	-	-	-	-	-
+AAUGAAUAAUAAUUUGAUGAUGUG	miRNA_521	AUGAAUA	116	-	-	-	-	-	-	-	-	cca-mirseq_32	-	-	-
+GAUGACAUGGGCAUCAAAAUG	miRNA_280	AUGACAU	117	-	-	-	-	cca-mir7828-3p	-	-	-	-	-	-	-
+AAUGCAUGGCGUGGGAGCAACU	miRNA_122	AUGCAUG	118	-	cca-mirn9-novel	-	-	-	-	-	-	-	-	-	-
+UAUGCGUGCUCACUCUCUAUC	miRNA_508	AUGCGUG	119	-	-	-	-	-	-	novel_8	-	-	-	-	-
+GAUGGAGGGACGGAGAGG	miRNA_506	AUGGAGG	120	-	-	-	-	-	-	novel_3	-	-	-	-	-
+GAUGGGUGACUCGGGCAGAUUU	miRNA_304	AUGGGUG	121	-	-	-	-	cca-mir482a-4-5p	-	-	-	-	-	-	-
+GAUGGGUGACCGGGGAAGAUUU	miRNA_303	AUGGGUG	121	-	-	-	-	cca-mir482a-3-5p	-	-	-	-	-	-	-
+GAUGGGUGACUGGGGAAGGUUU	miRNA_269	AUGGGUG	121	-	-	-	-	cca-mir482a-5-5p	-	-	-	-	-	-	-
+CAUGUGCCCUGAUCCUCCAUC	miRNA_385	AUGUGCC	122	-	-	-	-	cca-mir164-2-3p	-	-	-	-	-	-	-
+CAUGUGCCCUGCUUCUCCACC	miRNA_383	AUGUGCC	122	-	-	-	-	cca-mir164-1-3p	-	-	-	-	-	-	-
+CAUGUGCCUGUGUUCUCCAUC	miRNA_163	AUGUGCC	122	-	-	car-mirn5560, car-mirn5561	cca-mirn20	-	-	-	-	cca-mir164	-	-	-
+AAUGUGUAUUAUGAGAAAUGGAAA	miRNA_588	AUGUGUA	123	-	-	-	-	-	-	-	-	cca-mirseq_33	-	-	-
+AAUUAAGAAUAUAUAUUGGACGUG	miRNA_519	AUUAAGA	124	-	-	-	-	-	-	-	-	cca-mirseq_34	-	-	-
+AAUUAGCCCUCUUGCCUUGA	miRNA_633	AUUAGCC	125	-	-	-	-	-	-	-	-	cca-mirseq_35	-	-	-
+AAUUCCAUUUUGGCCGGACACGUG	miRNA_634	AUUCCAU	126	-	-	-	-	-	-	-	-	cca-mirseq_36	-	-	-
+GAUUGAACCUCACCAAUAUCG	miRNA_387	AUUGAAC	127	-	-	-	-	cca-mir171-11-3p	-	-	-	-	-	-	-
+UAUUGGCACGGCUCAAUCAAA	miRNA_435	AUUGGCA	128	-	-	-	-	cca-mir171b-1-5p	-	-	-	-	-	-	-
+UAUUGGCACGGCUCAAUCAGA	miRNA_597	AUUGGCA	128	-	-	-	-	-	-	-	-	cca-mir171-3-5p	-	-	-
+UAUUGGCCUGGUUCACUCAGA	miRNA_13	AUUGGCC	129	car-mir171c-known, car-mir171d-known, car-mir171k-known, car-mir171l-known, car-mir171m-known	-	-	cca-mir170a	cca-mir171-1-5p	-	-	-	cca-mir171	car-mir171a, cca-mir171a	-	-
+UAUUGGUCCGGUUCACUCGGA	miRNA_117	AUUGGUC	130	car-mir171i-probable	-	-	-	-	-	-	-	cca-mirseq_100	-	-	-
+UAUUGGUGCGGUUCAAUGGCA	miRNA_430	AUUGGUG	131	-	-	-	-	cca-mir171-7-5p	-	-	-	cca-mir171-2-5p	-	-	-
+UAUUGGUGAGGUUCAAUCCGA	miRNA_386	AUUGGUG	131	-	-	-	-	cca-mir171-10-5p	-	-	-	-	-	-	-
+AAUUGGUGAGUGGGCUCUAUGAAC	miRNA_635	AUUGGUG	131	-	-	-	-	-	-	-	-	cca-mirseq_37	-	-	-
+UAUUGGUGCGGUUCAAUUAGA	miRNA_431	AUUGGUG	131	-	-	-	-	cca-mir171-8-5p	-	-	-	-	-	-	-
+CAUUGUUUCUUGUUUUUUUAA	miRNA_286	AUUGUUU	132	-	-	-	-	cca-mir837-5p	-	-	-	-	-	-	-
+GAUUUAGGUUCGUAUGUAAAC	miRNA_119	AUUUAGG	133	car-mir6149c-probable	-	-	-	-	-	-	-	-	-	-	-
+AAUUUAGUUCAAAAUAUGAGGUGU	miRNA_522	AUUUAGU	134	-	-	-	-	-	-	-	-	cca-mirseq_38	-	-	-
+AAUUUAGUUCAAAGCAUGAGGUGU	miRNA_637	AUUUAGU	134	-	-	-	-	-	-	-	-	cca-mirseq_39	-	-	-
+GAUUUAUCAUGGGACUUACAUUU	miRNA_562	AUUUAUC	135	-	-	-	-	-	-	-	-	cca-mirseq_90	-	-	-
+CAUUUGCCUUGCUGAAACUUG	miRNA_132	AUUUGCC	136	-	cca-mirn12-novel	-	-	-	-	-	-	cca-mirseq_76	-	-	-
+UCAAAGAUCCACCUUCAGUCCAAU	miRNA_455	CAAAGAU	137	-	-	-	-	-	car-mir5018	-	-	-	-	-	-
+CCAAAGGGAUCGCAUUGAUCC	miRNA_149	CAAAGGG	138	-	cca-mir393-known	-	-	-	-	-	-	-	-	-	-
+ACAAAGUUUGAUCCUGACAAG	miRNA_240	CAAAGUU	139	-	-	-	-	cca-mir4245-5p	-	-	-	-	-	-	-
+ACAAAGUUUUAUUAUGACAAG	miRNA_473	CAAAGUU	139	-	-	-	-	-	car-mir4245	-	-	-	-	-	-
+UCAACAAGAUCUUCUAGCUCU	miRNA_162	CAACAAG	140	-	-	car-mirn5558, car-mirn5559	-	-	-	-	-	-	-	-	-
+UCAAGACUGGAUGAGAAUUUUCC	miRNA_514	CAAGACU	141	-	-	-	-	-	-	-	-	cca-mirseq_101	-	-	-
+CCAAGUGUUCUGUUAUUAUUUAC	miRNA_534	CAAGUGU	142	-	-	-	-	-	-	-	-	cca-mirseq_77	-	-	-
+UCAAUGCAUUGUAAGUGAUUA	miRNA_451	CAAUGCA	143	-	-	-	-	-	car-mir161	-	-	-	-	-	-
+UCAAUGCGAUCCCUUUGGAUG	miRNA_252	CAAUGCG	144	-	-	-	-	cca-mir393b-3p	-	-	-	-	-	-	-
+UCAAUUGGUAUCAGAGCUUGG	miRNA_288	CAAUUGG	145	-	-	-	-	cca-mir845b-5p	-	-	-	-	-	-	-
+UCAAUUGGUAUCAGAGCAUC	miRNA_710	CAAUUGG	145	-	-	-	-	-	-	-	-	-	-	-	cca-mir845b-5p
+ACACUCUCUCCGUCUCACUUU	miRNA_244	CACUCUC	146	-	-	-	-	cca-mir1023e-5p	-	-	-	-	-	-	-
+GCAGCAUCAUCAAGAUUCCCG	miRNA_440	CAGCAUC	147	-	-	-	-	cca-mir172-1-5p	-	-	-	-	-	-	-
+CCAGGCCACCGCGCGACAGAUGC	miRNA_52	CAGGCCA	148	car-mirn4a-novel, car-mirn4b-novel, car-mirn4c-novel	-	-	-	-	-	-	-	-	-	-	-
+GCAGGCUCAUGCAGACAGGCA	miRNA_467	CAGGCUC	149	-	-	-	-	-	car-mir8049	-	-	-	-	-	-
+ACAGGGAAGAGGAACAGCAUA	miRNA_242	CAGGGAA	150	-	-	-	-	cca-mir408b-5p	-	-	-	-	-	-	-
+UCAGGGUUCAUAUCAGAAAGC	miRNA_594	CAGGGUU	151	-	-	-	-	-	-	-	-	cca-mirseq_102	-	-	-
+UCAGUGGAGAUGAAACAUUU	miRNA_285	CAGUGGA	152	-	-	-	-	cca-mir6476a-3p	-	-	-	-	-	-	-
+GCAUCAGAGGAGUCAGGCAGG	miRNA_380	CAUCAGA	153	-	-	-	-	cca-mir160a-1-3p	-	-	-	-	-	-	-
+UCAUCGUAAGAGAUCCGAAUU	miRNA_297	CAUCGUA	154	-	-	-	-	cca-mir9568-3p	-	-	-	-	-	-	-
+UCAUUGAGUGCAGCAUUGAUA	miRNA_479	CAUUGAG	155	-	-	-	-	-	car-mir397	-	-	-	-	-	-
+UCAUUGAGUGCAGCGUUGAUG	miRNA_22	CAUUGAG	155	car-mir397a-known, car-mir397b-known, car-mir397c-known, car-mir397d-known	cca-mir397-known	car-mir397a	cca-mir397a	cca-mir397a-1-5p	-	-	-	cca-mir397	car-mir397, cca-mir397	-	-
+UCAUUUUGUGUGCCAUGAUCCA	miRNA_369	CAUUUUG	156	-	-	-	-	cca-mir1515a-3p	-	-	-	-	-	-	-
+UCCAAAGGGAUCGCAUUGAUCC	miRNA_178	CCAAAGG	157	-	-	car-mir393a	-	-	-	-	-	-	-	-	car-mir393a-5p
+CCCAAGUCAGGCUAGAGGGG	miRNA_54	CCAAGUC	158	car-mirn16a-novel, car-mirn16b-novel	-	-	-	-	-	-	-	-	-	-	-
+UCCAGCAUCGUCAAGAUUCA	miRNA_614	CCAGCAU	159	-	-	-	-	-	-	-	-	cca-mir172a	-	-	-
+UCCAUAUUUCACAAUCUCUCC	miRNA_293	CCAUAUU	160	-	-	-	-	cca-mir8746-5p	-	-	-	-	-	-	-
+ACCAUUGUGAUCUCUUUGGA	miRNA_616	CCAUUGU	161	-	-	-	-	-	-	-	-	cca-mir393	-	-	-
+UCCCACAGCUUCCUUGAACUU	miRNA_261	CCCACAG	162	-	-	-	-	cca-mir396-1-5p	-	-	-	-	-	-	-
+UCCCACAGCUUUAUUGAACCG	miRNA_700	CCCACAG	162	-	-	-	-	-	-	-	-	-	-	-	cca-mir396g-5p
+UCCCCAAUAUAGUUCCUCUCA	miRNA_146	CCCCAAU	163	-	cca-mirn5-novel	-	-	-	-	-	-	-	-	-	-
+GCCCCUCUGGCCAGUUCUUGGACC	miRNA_579	CCCCUCU	164	-	-	-	-	-	-	-	-	cca-mirseq_91	-	-	-
+GCCCUCUUUUCUUCUGUCAACC	miRNA_15	CCCUCUU	165	car-mir156a-known, car-mir156b-known, car-mir156c-known, car-mir156h-known, car-mir156j-known	-	-	-	-	-	-	-	-	-	-	-
+CCCGCCUUGCAUCAACUGAAU	miRNA_158	CCGCCUU	166	-	-	car-mirn5545, car-mirn5576, car-mirn5577	cca-mirn23	cca-mir168a-3p	-	-	-	-	-	-	-
+ACCGCGUUUCUUUGUAUGAAG	miRNA_154	CCGCGUU	167	-	cca-mirn7-novel	-	-	-	-	-	-	-	-	-	-
+ACCGCGUUUCUUUGUAUGAA	miRNA_112	CCGCGUU	167	car-mirn13-novel	-	-	-	-	-	-	-	-	-	-	-
+ACCGCGUUUCUUUGUAUAAAG	miRNA_709	CCGCGUU	167	-	-	-	-	-	-	-	-	-	-	-	car-mir7122a-3p
+UCCUAACUUAGGUUGAUCUCCAAG	miRNA_610	CCUAACU	168	-	-	-	-	-	-	-	-	cca-mirseq_103	-	-	-
+UCCUAUGGUCGAAAGAUUCA	miRNA_468	CCUAUGG	169	-	-	-	-	-	car-mir8051	-	-	-	-	-	-
+UCCUCAGGAUACAGAUUACCU	miRNA_393	CCUCAGG	170	-	-	-	-	cca-mir2111-3p	-	-	-	-	-	-	-
+UCCUUUUCUGGUUGUAGUUCC	miRNA_191	CCUUUUC	171	-	-	-	cca-mirn18	-	-	-	-	-	-	-	-
+UCGAACCAGGCUUCAUUCCCC	miRNA_681	CGAACCA	172	-	-	-	-	-	-	-	-	-	car-mir166f, cca-mir166f	-	-
+UCGAACCAGACAGCAUUCCCC	miRNA_696	CGAACCA	172	-	-	-	-	-	-	-	-	-	-	-	car-mir166h-3p, cca-mir166h1-5p
+UCGAACCAGACGACAUUCCCC	miRNA_341	CGAACCA	172	-	-	-	-	cca-mir166a-3-3p	-	-	-	-	-	-	-
+CCGACUCAUUCACUUAACCAC	miRNA_603	CGACUCA	173	-	-	-	-	-	-	-	-	cca-nmir-1-5p	-	-	-
+UCGACUCGAUUAACUAGCCACAGG	miRNA_611	CGACUCG	174	-	-	-	-	-	-	-	-	cca-mirseq_104	-	-	-
+ACGAGUGAUUGGUAGUGUUGUACC	miRNA_639	CGAGUGA	175	-	-	-	-	-	-	-	-	cca-mirseq_40	-	-	-
+UCGAGUUUGAGCUUGAGCUUU	miRNA_316	CGAGUUU	176	-	-	-	-	cca-mir6459a-4-3p	-	-	-	-	-	-	-
+UCGAUAAACCUCUGCAUCCAG	miRNA_8	CGAUAAA	177	car-mir162a-known, car-mir162b-known, car-mir162c-known, car-mir162d-known, car-mir162e-known, car-mir162f-known, car-mir162g-known	-	car-mir162a, car-mir162b	cca-mir162a	cca-mir162a-3p	-	-	car-mir162a	cca-mir162	car-mir162, cca-mir162	-	cca-mir162a-3p
+UCGAUAACACCUCUGCAUCCAG	miRNA_477	CGAUAAC	178	-	-	-	-	-	car-mir162	-	-	-	-	-	-
+UCGAUCGAGUCUUUGAAUACC	miRNA_196	CGAUCGA	179	-	-	-	cca-mirn42	-	-	-	-	-	-	-	-
+UCGCAGAAGACAGCCGCAUC	miRNA_95	CGCAGAA	180	car-mirn17-novel	-	-	cca-mirn31	-	-	-	-	cca-mirseq_105	-	-	-
+UCGCAGAAGAGAUGGCACCUAU	miRNA_523	CGCAGAA	180	-	-	-	-	-	-	-	-	cca-mirseq_106	-	-	-
+UCGCAGGAGAGAUGAAACCGAA	miRNA_140	CGCAGGA	181	-	cca-mirn3-novel	-	cca-mir391a	-	-	-	-	cca-mirseq_107	car-mir5225#, cca-mir5225#	-	-
+ACGCCCUUGUGGUUUGACU	miRNA_500	CGCCCUU	182	-	-	-	-	-	-	novel_2	-	-	-	-	-
+CCGCGUUUCUUUGUAUGAAGA	miRNA_299	CGCGUUU	183	-	-	-	-	cca-mir7122a-3p	-	-	-	-	-	-	-
+UCGCUUGGUGCAGGUCGGGAA	miRNA_346	CGCUUGG	184	-	-	-	-	cca-mir168a-5p	-	-	-	cca-mir168	car-mir168a, cca-mir168a	-	-
+CCGGAAGAAGCAAAUUAAGUAA	miRNA_371	CGGAAGA	185	-	-	-	-	cca-mir1526-5p	-	-	-	-	-	-	-
+UCGGACCAGGCUUCAUU	miRNA_343	CGGACCA	186	-	-	-	-	cca-mir166-3-3p	-	-	-	-	-	-	-
+UCGGACCAGGCUUCAUUCCUC	miRNA_342	CGGACCA	186	-	-	-	-	cca-mir166-4-3p	-	-	-	-	car-mir166d, cca-mir166d	-	-
+UCGGACCAGGCUUCAUUCCCC	miRNA_0	CGGACCA	186	car-mir166c-known, car-mir166d-known, car-mir166e-known, car-mir166f-known, car-mir166g-known, car-mir166h-known, car-mir166i-known, car-mir166j-known, car-mir166k-known, car-mir166l-known, car-mir166m-known, car-mir166n-known, car-mir166o-known	-	car-mir165a, car-mir165b, car-mir165c, car-mir165d, car-mir165f	cca-mir165b, cca-mir165c, cca-mir165d, cca-mir165e, cca-mir165f	cca-mir166a-1-3p, cca-mir166a-2-3p	-	-	-	cca-mir166	car-mir166a, cca-mir166a	-	-
+UCGGACCAGGCUUCAUUCCCU	miRNA_682	CGGACCA	186	-	-	-	-	-	-	-	-	-	car-mir166g, cca-mir166g	-	-
+UCGGACCAGGCUUCAUCCCCC	miRNA_679	CGGACCA	186	-	-	-	-	-	-	-	-	-	car-mir165, cca-mir165	-	-
+CCGGACCAGGCUUCAUCCCAG	miRNA_688	CGGACCA	186	-	-	-	-	-	-	-	-	-	-	car-mir166c	-
+UCGGACCAGGCUUCAUUCCCCC	miRNA_218	CGGACCA	186	-	-	-	-	cca-mir166-1-3p, cca-mir166-2-3p	-	-	-	-	car-mir166e, cca-mir166e	-	cca-mir166h2-3p
+UCGGACCACGCUUCAUUCCCC	miRNA_683	CGGACCA	186	-	-	-	-	-	-	-	-	-	car-mir166h, cca-mir166h	-	-
+GCGGCAUCAUCAAGAUUCACACA	miRNA_442	CGGCAUC	187	-	-	-	-	cca-mir172-2-5p	-	-	-	-	-	-	-
+UCGGCGUCCUCCUUGCACCAC	miRNA_36	CGGCGUC	188	car-mirn10a-novel, car-mirn10b-novel, car-mirn10c-novel	-	car-mirn17a, car-mirn17b	cca-mirn6640a	-	-	-	-	cca-mirseq_108	-	-	-
+ACGGGGACGAGGCAGCGCAUG	miRNA_12	CGGGGAC	189	car-mir408a-probable, car-mir408b-probable, car-mir408c-probable, car-mir408d-probable, car-mir408e-probable, car-mir408f-probable	-	-	-	-	-	-	-	-	-	-	-
+ACGGGGACGAGGCAGAGCAUG	miRNA_99	CGGGGAC	189	car-mir408g-known	-	-	-	-	-	-	-	-	-	-	-
+CCGGUGCUGGCCUGCGGGC	miRNA_496	CGGUGCU	190	-	-	-	-	-	-	novel_1	-	-	-	-	-
+GCGUAUGAGGAGCCAUGCAUA	miRNA_41	CGUAUGA	191	car-mir160a-known, car-mir160b-known, car-mir160c-known	-	-	-	cca-mir160-3p	-	-	-	-	-	-	-
+CCGUCGCGCCAUGUAGGAGCG	miRNA_185	CGUCGCG	192	-	-	-	cca-mirn19, cca-mirn24, cca-mirn29	-	-	-	-	-	-	-	-
+UCGUCGCGCCAUGUAGGAGCG	miRNA_150	CGUCGCG	192	-	cca-mirn6-novel	-	-	-	-	-	-	-	-	-	-
+UCGUGCUCAUGGCAUCUCAUC	miRNA_61	CGUGCUC	193	car-mirn15a-novel, car-mirn15b-novel	-	-	-	-	-	-	-	-	-	-	-
+UCGUGGUAUCCAAGAACUUGG	miRNA_120	CGUGGUA	194	-	cca-mirn1-novel	-	cca-mirn27	-	-	-	-	-	-	-	-
+GCUAAACCCUCGUCCUGUCUG	miRNA_555	CUAAACC	195	-	-	-	-	-	-	-	-	cca-nmir-2-5p	-	-	-
+GCUAAUUUCUCAGUAUAUUGC	miRNA_129	CUAAUUU	196	-	cca-mirn10-novel	-	-	-	-	-	-	-	-	-	-
+ACUACGUGAUAUUGGCACGGCUC	miRNA_422	CUACGUG	197	-	-	-	-	cca-mir171-13-5p	-	-	-	-	-	-	-
+ACUAGCCGUUGGUGCUGUCGGACG	miRNA_640	CUAGCCG	198	-	-	-	-	-	-	-	-	cca-mirseq_41	-	-	-
+UCUAGUUAAAGUAAUUCAACA	miRNA_311	CUAGUUA	199	-	-	-	-	cca-mir5167b-5p	-	-	-	-	-	-	-
+GCUAUAAGGAGUAAGAAUGAGUGC	miRNA_583	CUAUAAG	200	-	-	-	-	-	-	-	-	cca-mirseq_92	-	-	-
+GCUCAAGAAAGCUGCGGGAAA	miRNA_5	CUCAAGA	201	car-mir396b-probable, car-mir396e-probable, car-mir396f-probable, car-mir396g-probable, car-mir396i-probable, car-mir396j-probable, car-mir396k-probable, car-mir396l-probable	-	-	-	cca-mir396b-1-3p	-	-	-	-	-	-	-
+ACUCGACUCGACUCGUUUGCAGCC	miRNA_632	CUCGACU	202	-	-	-	-	-	-	-	-	cca-mirseq_42	-	-	-
+UCUCGGACCAGGCUUCAUUCC	miRNA_64	CUCGGAC	203	car-mir166a-known, car-mir166b-known	-	car-mir165e	cca-mir165a	-	-	-	-	-	car-mir166b, cca-mir166b	-	-
+ACUCUCCCUCAAGGGCUUCCG	miRNA_268	CUCUCCC	204	-	-	-	-	cca-mir477i-2-5p	-	-	-	-	-	-	-
+ACUCUCCCUCAAGGGCUUCCCC	miRNA_90	CUCUCCC	204	car-mir477a-probable	-	-	-	-	-	-	-	-	-	-	-
+ACUCUCCCUCAAGGGCUUCCC	miRNA_229	CUCUCCC	204	-	-	-	-	cca-mir477i-1-5p	-	-	-	-	-	-	-
+ACUCUCCCUCAAGGGCUUCCGA	miRNA_43	CUCUCCC	204	car-mir477b-known, car-mir477c-known, car-mir477d-known	-	car-mir477a, car-mir477b, car-mir477c	-	-	-	-	-	-	-	-	-
+GCUCUCUAUGCUUCUGUCA	miRNA_375	CUCUCUA	205	-	-	-	-	cca-mir157-3p	-	-	-	-	-	-	-
+GCUCUCUAUGCUUCUGUCAUC	miRNA_59	CUCUCUA	205	car-mir156f-known, car-mir156g-known	-	-	-	-	-	-	-	-	-	-	-
+GCUCUCUAGUCUUCUGUCAUC	miRNA_104	CUCUCUA	205	car-mir156d-known	-	-	-	-	-	-	-	-	-	-	-
+GCUCUCUAGUCUUCUGUCAUCA	miRNA_377	CUCUCUA	205	-	-	-	-	cca-mir157a-1-3p	-	-	-	-	-	-	-
+GCUCUCUCUUCUUCUGCCAAACACA	miRNA_127	CUCUCUC	206	-	cca-mir156-probable	-	-	-	-	-	-	-	-	-	-
+CCUCUGGCCAGAUCUUGGACC	miRNA_55	CUCUGGC	207	car-mirn16a-novel, car-mirn16b-novel	-	-	-	-	-	-	-	-	-	-	-
+GCUCUGUCUUGGCUGGACAUGC	miRNA_325	CUCUGUC	208	-	-	-	-	cca-mir6198-5p	-	-	-	-	-	-	-
+CCUCUUCCUCUUCCUCUUUCAU	miRNA_402	CUCUUCC	209	-	-	-	-	cca-mir2673a-1-5p	-	-	-	-	-	-	-
+CCUCUUCCUCUUCCUCUUCCGC	miRNA_389	CUCUUCC	209	-	-	-	-	cca-mir2673a-2-3p	-	-	-	-	-	-	-
+ACUGAAGUGUUUGGGGGAACU	miRNA_548	CUGAAGU	210	-	-	-	-	-	-	-	-	cca-mir395-1-3p	-	-	-
+CCUGAGGAGUUGUUGGCAGUG	miRNA_136	CUGAGGA	211	-	cca-mirn8-novel	-	-	-	-	-	-	-	-	-	-
+GCUGAGUUUGAACACAAAAUU	miRNA_295	CUGAGUU	212	-	-	-	-	cca-mir9557-3p	-	-	-	-	-	-	-
+GCUGAUUCUCAGAUUUUAAAC	miRNA_485	CUGAUUC	213	-	-	-	-	-	car-mir3434	-	-	-	-	-	-
+CCUGCAUCUGCACCCGCACCU	miRNA_414	CUGCAUC	214	-	-	-	-	cca-mir1030i-5p	-	-	-	-	-	-	-
+UCUGCAUUUGCACCUGCACCU	miRNA_301	CUGCAUU	215	-	-	-	-	cca-mir530-5p	-	-	-	-	-	-	-
+UCUGCGAAAAUGUGAUUUUCUG	miRNA_454	CUGCGAA	216	-	-	-	-	-	car-mir4392	-	-	-	-	-	-
+UCUGCGCUGCACCCAAUCAUG	miRNA_20	CUGCGCU	217	car-mir397a-known, car-mir397b-known, car-mir397c-known, car-mir397d-known	cca-mir397-known	-	-	cca-mir397a-1-3p	-	-	-	-	-	-	-
+ACUGUCGAGGAAGGCUUUCCC	miRNA_173	CUGUCGA	218	-	-	car-mirn5546	-	-	-	-	-	-	-	-	-
+UCUGUCGCAGGUGACUUUCGC	miRNA_110	CUGUCGC	219	car-mirn3-novel	-	car-mirn5544, car-mirn5574, car-mirn5575	cca-mirn15, cca-mirn16	-	-	-	-	cca-mirseq_109	-	-	-
+ACUGUGGAAGCAAAGCGACGU	miRNA_195	CUGUGGA	220	-	-	-	cca-mirn41	-	-	-	-	-	-	-	-
+ACUUAUUGGAUAUUCGUAGACUAU	miRNA_527	CUUAUUG	221	-	-	-	-	-	-	-	-	cca-mirseq_43	-	-	-
+UCUUCCCUAGUCCUCCCAUCCC	miRNA_208	CUUCCCU	222	-	-	-	-	cca-mir482a-3-3p, cca-mir482a-4-3p, cca-mir482a-5-3p	-	-	-	-	-	-	-
+CCUUCCUCUCUUCUCCCUCUUC	miRNA_276	CUUCCUC	223	-	-	-	-	cca-mir7530-5p	-	-	-	-	-	-	-
+UCUUGAAGAAAUUUUCAGGAUC	miRNA_466	CUUGAAG	224	-	-	-	-	-	car-mir6483	-	-	-	-	-	-
+UCUUGCUCAAAUGAGUAUUCCA	miRNA_153	CUUGCUC	225	-	cca-mir828-known	-	-	cca-mir828a-5p	-	-	-	-	car-mir828, cca-mir828	-	-
+UCUUGCUCAAAUGAGAAUUCCA	miRNA_695	CUUGCUC	225	-	-	-	-	-	-	-	-	-	-	car-mir828a	-
+UCUUUCCUAUCCCUCCCAUUCC	miRNA_510	CUUUCCU	226	-	-	-	-	-	-	-	car-mir482b	-	-	-	-
+AGAAAAGUGAAGAAAUGAUGG	miRNA_19	GAAAAGU	227	car-mirn1a-novel, car-mirn1b-novel, car-mirn1c-novel, car-mirn1d-novel, car-mirn1e-novel	-	-	-	-	-	-	-	-	-	-	-
+AGAAAGUGCAGAAAGUUUCUCC	miRNA_470	GAAAGUG	228	-	-	-	-	-	car-mir8166	-	-	-	-	-	-
+AGAACCGGACCGGGUAUCGACUCG	miRNA_533	GAACCGG	229	-	-	-	-	-	-	-	-	cca-mirseq_44	-	-	-
+AGAACUAUCAAAGUGGGACGGAGG	miRNA_641	GAACUAU	230	-	-	-	-	-	-	-	-	cca-mirseq_45	-	-	-
+UGAACUCUCUCCCUCAACGGCU	miRNA_159	GAACUCU	231	-	-	car-mir477d, car-mir477e	-	cca-mir1446-5p	-	-	-	-	-	-	-
+UGAAGCUACCACAUGAUCUGA	miRNA_705	GAAGCUA	232	-	-	-	-	-	-	-	-	-	-	-	car-mir167a1-5p
+UGAAGCUGCCAGCAUGAUCUA	miRNA_188	GAAGCUG	233	-	-	-	cca-mir167b, cca-mir167c	cca-mir167-1-5p	-	-	-	cca-mir167	car-mir167c, cca-mir167c	-	-
+UGAAGCUGCCAGCAUGAUCUAA	miRNA_337	GAAGCUG	233	-	-	-	-	cca-mir167-3-3p	-	-	-	-	car-mir167d, cca-mir167d	-	car-mir167a2-5p
+UGAAGCUGCCAGCAUGAUCU	miRNA_9	GAAGCUG	233	car-mir167b-probable, car-mir167c-probable, car-mir167e-probable, car-mir167f-probable, car-mir167g-probable, car-mir167h-known, car-mir167i-probable	-	car-mir167a, car-mir167b, car-mir167c, car-mir167d, car-mir167e	-	-	-	-	-	-	-	-	-
+UGAAGCUGCCAACACGAUCUUA	miRNA_334	GAAGCUG	233	-	-	-	-	cca-mir167-5-5p	-	-	-	-	-	-	-
+UGAAGCUGCCAGCAUGAUCUGA	miRNA_86	GAAGCUG	233	car-mir167a-known	-	car-mir167f, car-mir167g	cca-mir167a	cca-mir167a-5p	-	-	-	cca-mir167	car-mir167a, cca-mir167a	-	-
+UGAAGCUGCCAGCAUGAUCUGG	miRNA_26	GAAGCUG	233	car-mir167d-known, car-mir167j-known, car-mir167k-known, car-mir167l-known	-	-	-	cca-mir167-4-5p	-	-	-	-	car-mir167b, cca-mir167b	car-mir167g	-
+UGAAGUGUUUGGGGGAACUCC	miRNA_568	GAAGUGU	234	-	-	-	-	-	-	-	-	cca-mir395-3-3p	-	-	-
+GGAAUCUUGAUGAUGCUGCAGCAG	miRNA_445	GAAUCUU	235	-	-	-	-	cca-mir172d-1-3p	-	-	-	-	-	-	cca-mir172-3p
+GGAAUCUUGAUGAUGCUGCAU	miRNA_176	GAAUCUU	235	-	-	car-mir172c	cca-mir172b	-	-	-	-	cca-mir172	car-mir172a, cca-mir172a	-	-
+GGAAUCUUGAUGAUGCUGCAUCAG	miRNA_441	GAAUCUU	235	-	-	-	-	cca-mir172-2-3p	-	-	-	-	-	-	-
+AGAAUCUUGAUGAUGCUCCAC	miRNA_439	GAAUCUU	235	-	-	-	-	cca-mir172-1-3p	-	-	-	-	-	-	-
+UGAAUCUUGAUGAUGCCGCAC	miRNA_443	GAAUCUU	235	-	-	-	-	cca-mir172-3-3p	-	-	-	-	-	-	-
+AGAAUCUUGAUGAUGCUGCAU	miRNA_165	GAAUCUU	235	-	-	car-mir172a, car-mir172b	cca-mir172a	-	-	-	-	cca-mir172	car-mir172b, cca-mir172b	-	-
+GGAAUGGGAGGACUGGGAAAG	miRNA_220	GAAUGGG	236	-	-	-	-	cca-mir482b-1-5p, cca-mir482b-2-5p	-	-	-	-	-	-	-
+GGAAUGGGCUGCUAGGGAUGG	miRNA_671	GAAUGGG	236	-	-	-	-	-	-	-	-	-	car-mir482a#, cca-mir482a#	-	-
+GGAAUGGGCUGCUAGGGAUG	miRNA_32	GAAUGGG	236	car-mir482a-known, car-mir482b-known, car-mir482c-known	-	-	-	-	-	-	-	-	-	-	-
+GGAAUGUUGUCUGGUGCGAGG	miRNA_31	GAAUGUU	237	car-mir166d-known, car-mir166h-known, car-mir166l-known, car-mir166o-known	-	-	-	cca-mir166-3-5p	-	-	-	-	-	-	-
+GGAAUGUUGUCUGGCUCGAGG	miRNA_16	GAAUGUU	237	car-mir166f-known, car-mir166g-known, car-mir166i-known, car-mir166m-known, car-mir166n-known	-	-	-	-	-	-	-	-	-	-	-
+GGAAUUGGUGGAUUGUCAAGC	miRNA_270	GAAUUGG	238	-	-	-	-	cca-mir482a-1-3p	-	-	-	-	-	-	-
+AGACAAAAAUAUAGACACCAAA	miRNA_406	GACAAAA	239	-	-	-	-	cca-mir2923-3p	-	-	-	-	-	-	-
+CGACAGAAGAGAGUGAGCACA	miRNA_48	GACAGAA	240	car-mir156e-probable, car-mir156i-probable, car-mir156k-probable	-	-	-	-	-	-	-	-	-	-	-
+CGACAGAAGAGAGUGAGCAC	miRNA_361	GACAGAA	240	-	-	-	-	cca-mir156g-5p	-	-	-	-	-	-	-
+UGACAGAAGAGAGUGAGCAC	miRNA_171	GACAGAA	240	-	-	car-mir156e	cca-mir156c	-	-	-	car-mir156a	-	-	-	-
+UGACAGAAGAGAGUGAGCACA	miRNA_373	GACAGAA	240	-	-	-	-	cca-mir156-5p	-	-	-	-	-	-	-
+AGACAGGACGAGGGUUUAGCC	miRNA_569	GACAGGA	241	-	-	-	-	-	-	-	-	cca-nmir-2-3p	-	-	-
+GGACAGUCUCAGGUAGACA	miRNA_315	GACAGUC	242	-	-	-	-	cca-mir5368-3p	-	-	-	-	-	car-mir5368	car-mir5368-5p, cca-mir368-3p
+AGACCCGACGCGACUGACAGAUAA	miRNA_457	GACCCGA	243	-	-	-	-	-	car-mir5141	-	-	-	-	-	-
+UGACCGUCGCUCCAACAUGGC	miRNA_182	GACCGUC	244	-	-	-	cca-mirn6, cca-mirn7, cca-mirn8	-	-	-	-	-	-	-	-
+UGACGGUCUACCUCUGGCAGC	miRNA_629	GACGGUC	245	-	-	-	-	-	-	-	-	cca-mirseq_110	-	-	-
+AGACGGUGACGACUCGGCCGAGUC	miRNA_532	GACGGUG	246	-	-	-	-	-	-	-	-	cca-mirseq_46	-	-	-
+AGACGUGCAGCUGCCAAACAUUGC	miRNA_531	GACGUGC	247	-	-	-	-	-	-	-	-	cca-mirseq_47	-	-	-
+AGACUAUAUUUGAAUCGAGAGUGU	miRNA_530	GACUAUA	248	-	-	-	-	-	-	-	-	cca-mirseq_48	-	-	-
+UGACUCAAGACUUCAGCUUCA	miRNA_469	GACUCAA	249	-	-	-	-	-	car-mir8140	-	-	-	-	-	-
+AGACUCCUCUUCUUCAUGCUG	miRNA_484	GACUCCU	250	-	-	-	-	-	car-mir847	-	-	-	-	-	-
+UGACUGGCUCUUAUUGAUCAUG	miRNA_592	GACUGGC	251	-	-	-	-	-	-	-	-	cca-mirseq_111	-	-	-
+UGAGAAUCUUGAUGAUGCUGCAU	miRNA_447	GAGAAUC	252	-	-	-	-	cca-mir172d-2-3p	-	-	-	-	-	-	car-mir172d-3p
+UGAGAGAAGGAAGUAGACUCU	miRNA_317	GAGAGAA	253	-	-	-	-	cca-mir5640-5p	-	-	-	-	-	-	-
+CGAGAGUUGGACCGGGGG	miRNA_499	GAGAGUU	254	-	-	-	-	-	-	novel_17	-	-	-	-	-
+AGAGAUGUCUGCUUUGGAACA	miRNA_495	GAGAUGU	255	-	-	-	-	-	car-mir9558	-	-	-	-	-	-
+GGAGCAUCAUCAAGAUUCAC	miRNA_698	GAGCAUC	256	-	-	-	-	-	-	-	-	-	-	-	cca-mir172-5p
+UGAGCCGAACCAAUAUCACUC	miRNA_83	GAGCCGA	257	car-mir479a-known, car-mir479b-known	-	car-mir170f, car-mir170g	cca-mir170b	-	-	-	-	cca-mir171	-	-	-
+GGAGCUCUCUCCAGUCCAGUCC	miRNA_45	GAGCUCU	258	car-mir319c-probable, car-mir319h-probable, car-mir319i-probable	-	-	-	-	-	-	-	-	-	-	-
+GGAGCUCUCUUCAGUCCACUCA	miRNA_57	GAGCUCU	258	car-mir319b-probable, car-mir319f-probable	-	-	-	-	-	-	-	-	-	-	-
+AGAGCUUCCUUCAGCCCACUC	miRNA_332	GAGCUUC	259	-	-	-	-	cca-mir319c-2-5p	-	-	-	-	-	-	-
+AGAGCUUUCUUCAGUCCACUC	miRNA_411	GAGCUUU	260	-	-	-	-	cca-mir319a-3-5p	-	-	-	-	-	-	-
+GGAGCUUUCUUCAGUCCACUCA	miRNA_30	GAGCUUU	260	car-mir319a-probable, car-mir319d-probable, car-mir319e-probable, car-mir319g-probable	-	-	-	-	-	-	-	-	-	-	-
+GGAGGAGGAAAGAGAAAGG	miRNA_509	GAGGAGG	261	-	-	-	-	-	-	novel_9	-	-	-	-	-
+GGAGGCAGCGGUUCAUCGAUC	miRNA_7	GAGGCAG	262	car-mir162a-known, car-mir162b-known, car-mir162c-known, car-mir162d-known, car-mir162e-known, car-mir162f-known, car-mir162g-known	-	-	-	-	-	-	-	-	-	-	-
+UGAGGCGCUUGGGGAGAGUGG	miRNA_46	GAGGCGC	263	car-mir477b-known, car-mir477c-known, car-mir477d-known	-	-	-	-	-	-	-	-	-	-	-
+AGAGGGAGAGGAAGAAGAGAAAA	miRNA_272	GAGGGAG	264	-	-	-	-	cca-mir7494b-3p	-	-	-	-	-	-	-
+UGAGUGAACCAGGCCAAUAUC	miRNA_571	GAGUGAA	265	-	-	-	-	-	-	-	-	cca-mir171-3-3p	-	-	-
+AGAGUGUGGGACAGAAGAUCCGUU	miRNA_643	GAGUGUG	266	-	-	-	-	-	-	-	-	cca-mirseq_49	-	-	-
+GGAGUGUUGGCUGGUCCGAUG	miRNA_21	GAGUGUU	267	car-mir166c-known, car-mir166e-known, car-mir166j-known, car-mir166k-known	-	-	-	-	-	-	-	-	-	-	-
+AGAGUUCCCUCGAACACUUCAC	miRNA_593	GAGUUCC	268	-	-	-	-	-	-	-	-	cca-mir395-2-5p	-	-	-
+AGAGUUCCCUUGAACACUUCA	miRNA_550	GAGUUCC	268	-	-	-	-	-	-	-	-	cca-mir395-3-5p	-	-	-
+AGAGUUGAGUUGAGUUGAGUUGGG	miRNA_460	GAGUUGA	269	-	-	-	-	-	car-mir5653	-	-	-	-	-	-
+AGAGUUGGAGAAAAGAUAACC	miRNA_394	GAGUUGG	270	-	-	-	-	cca-mir2275d-1-5p	-	-	-	-	-	-	-
+CGAUAAGCGUAGCCUCGGAUGUG	miRNA_552	GAUAAGC	271	-	-	-	-	-	-	-	-	cca-mirseq_78	-	-	-
+AGAUACUCAUUUGAACAAGAUG	miRNA_152	GAUACUC	272	-	cca-mir828-known	-	cca-mirn38	cca-mir828a-3p	-	-	-	-	-	-	-
+UGAUAGUGUCAACUAUUACCU	miRNA_398	GAUAGUG	273	-	-	-	-	cca-mir2612-5p	-	-	-	-	-	-	-
+UGAUAGUGAUGAUGAAGAUGA	miRNA_622	GAUAGUG	273	-	-	-	-	-	-	-	-	cca-mir414	-	-	-
+UGAUAUGCCAUGAACAGCGAUC	miRNA_58	GAUAUGC	274	car-mirn15a-novel, car-mirn15b-novel	-	car-mirn5568	-	-	-	-	-	-	-	-	-
+CGAUAUUGGUGAGGUUCAAUC	miRNA_73	GAUAUUG	275	car-mir171b-probable, car-mir171h-probable	-	-	-	-	-	-	-	-	-	-	-
+CGAUAUUGGCACGGCUCAAUC	miRNA_420	GAUAUUG	275	-	-	-	-	cca-mir171-12-5p	-	-	-	-	-	-	-
+AGAUAUUGGUCCGGUUCAAUC	miRNA_427	GAUAUUG	275	-	-	-	-	cca-mir171-5-5p	-	-	-	-	-	-	-
+AGAUCAUCUUGCAUUGUUUGA	miRNA_364	GAUCAUC	276	-	-	-	-	cca-mir1089-5p	-	-	-	-	-	-	-
+AGAUCAUGCGGUAGUUUCACC	miRNA_87	GAUCAUG	277	car-mir167a-known	-	-	-	cca-mir167a-3p	-	-	-	-	-	-	-
+UGAUGAUAAUGAUGAGGAUGA	miRNA_621	GAUGAUA	278	-	-	-	-	-	-	-	-	cca-mir414	-	-	-
+UGAUGAUGAUGAUGAUGAUGA	miRNA_620	GAUGAUG	279	-	-	-	-	-	-	-	-	cca-mir414	-	-	-
+AGAUGAUGAGAAGGGUAGGUCAAU	miRNA_291	GAUGAUG	279	-	-	-	-	cca-mir8691-5p	-	-	-	-	-	-	-
+UGAUGUUAUCUGUGGUACAAA	miRNA_289	GAUGUUA	280	-	-	-	-	cca-mir856-3p	-	-	-	-	-	-	-
+UGAUUGAACCGGACCAAUAUC	miRNA_428	GAUUGAA	281	-	-	-	-	cca-mir171-6-3p	-	-	-	-	-	-	-
+UGAUUGAACCGUGCCAACAUC	miRNA_388	GAUUGAA	281	-	-	-	-	cca-mir-171-12-3p	-	-	-	cca-mir171-1-3p	-	-	-
+UGAUUGAGCCGUGCCAAUAUC	miRNA_2	GAUUGAG	282	car-mir171c-known, car-mir171d-known, car-mir171e-probable, car-mir171g-probable, car-mir171i-probable, car-mir171j-probable, car-mir171k-known, car-mir171l-known, car-mir171m-known, car-mir171n-probable	-	car-mir170a, car-mir170b, car-mir170c, car-mir170d, car-mir170h, car-mir170i, car-mir170j	cca-mir170c, cca-mir170d, cca-mir170f	cca-mir171-1-3p, cca-mir171-3-3p, cca-mir171-4-3p, cca-mir171-8-3p	-	-	-	cca-mir171	car-mir171b, cca-mir171b	-	-
+AGAUUGAGCCGCGCCAAUAUC	miRNA_358	GAUUGAG	282	-	-	-	-	cca-mir171-10-3p	-	-	-	-	-	-	-
+UGAUUGAGCCGCGUCAAUAUC	miRNA_432	GAUUGAG	282	-	-	-	-	cca-mir171-9-3p	-	-	-	-	-	-	-
+UGAUUGAGCCGCGCCAAUAUC	miRNA_426	GAUUGAG	282	-	-	-	-	cca-mir171-5-3p	car-mir171	-	car-mir171a	-	-	-	-
+GGAUUUUCAAACUACUCCCUACAA	miRNA_282	GAUUUUC	283	-	-	-	-	cca-mir8001b-5p	-	-	-	-	-	-	-
+GGCAAAUACUCCUUUGGCAGGC	miRNA_228	GCAAAUA	284	-	-	-	-	cca-mir399-4-5p	-	-	-	-	-	-	-
+GGCAAGGUUGUCCCUGGCUACG	miRNA_66	GCAAGGU	285	car-mir169a-probable, car-mir169b-probable	-	-	-	-	-	-	-	-	-	-	-
+GGCAAGUCAUCCUUGGCUACC	miRNA_572	GCAAGUC	286	-	-	-	-	-	-	-	-	cca-mir169-3p	-	-	-
+GGCAAGUUGUUAUUGGCUACA	miRNA_347	GCAAGUU	287	-	-	-	-	cca-mir169-1-3p	-	-	-	-	-	-	cca-mir3169b-3p
+GGCAAGUUGUCUUUGGCUACA	miRNA_348	GCAAGUU	287	-	-	-	-	cca-mir169-2-3p	-	-	-	-	-	-	cca-mir169a-3p
+GGCAAGUUGUCCUUGGCUACG	miRNA_350	GCAAGUU	287	-	-	-	-	cca-mir169-3-3p	-	-	-	-	-	-	-
+GGCAAUUUGUCUCUUGGCUAC	miRNA_168	GCAAUUU	288	-	-	car-mirn5554	-	-	-	-	-	-	-	-	-
+UGCACCCGGUUCCCUCUCUCC	miRNA_161	GCACCCG	289	-	-	car-mirn5549, car-mirn5551	-	-	-	-	-	-	-	-	-
+UGCACUGCCUCUUCCCUGGCUG	miRNA_669	GCACUGC	290	-	-	-	-	-	-	-	-	-	car-mir408, cca-mir408	-	-
+UGCACUGCCUCUUCCCUGGCU	miRNA_10	GCACUGC	290	car-mir408a-probable, car-mir408b-probable, car-mir408c-probable, car-mir408d-probable, car-mir408e-probable, car-mir408f-probable, car-mir408g-known	-	car-mir408a, car-mir408b	-	-	-	-	-	-	-	-	-
+UGCAGAACAAGAAACUGAUGA	miRNA_483	GCAGAAC	291	-	-	-	-	-	car-mir837	-	-	-	-	-	-
+GGCAGAUCUCCUCUUGGCAGU	miRNA_106	GCAGAUC	292	car-mir399f-known	-	-	-	-	-	-	-	-	-	-	-
+UGCAGCAUUCUUCAGAUUCU	miRNA_613	GCAGCAU	293	-	-	-	-	-	-	-	-	cca-mir172	-	-	-
+GGCAUCGCCUGGCUUGGAAAGG	miRNA_4	GCAUCGC	294	car-mirn12a-novel, car-mirn12b-novel, car-mirn12c-novel, car-mirn18-novel, car-mirn7a-novel, car-mirn7b-novel, car-mirn7c-novel, car-mirn7d-novel, car-mirn7e-novel	-	car-mirn5570, car-mirn5571	-	-	-	-	-	-	-	-	-
+GGCAUGCAUGGAGAACUGGAA	miRNA_490	GCAUGCA	295	-	-	-	-	-	car-mir2086	-	-	-	-	-	-
+AGCAUUGGACUAGUGUGGUGACGU	miRNA_528	GCAUUGG	296	-	-	-	-	-	-	-	-	cca-mirseq_50	-	-	-
+UGCCAAAGGAGAUUUGCCCGG	miRNA_92	GCCAAAG	297	car-mir399j-probable	-	car-mir399a	-	cca-mir399f-3p	-	-	-	cca-mir399	car-mir399c, cca-mir399c	-	-
+UGCCAAAGGAGAGUUGCCCUA	miRNA_238	GCCAAAG	297	-	-	-	-	cca-mir399j-3p	-	-	-	cca-mir399	car-mir399a, cca-mir399a	-	-
+UGCCAAAGGAGAUUUGCCCCG	miRNA_203	GCCAAAG	297	-	-	-	cca-mir399c	cca-mir399-4-3p	-	-	-	cca-mir399	-	-	-
+UGCCAAAGGAGAACGGCCCUG	miRNA_225	GCCAAAG	297	-	-	-	-	cca-mir399a-3p	-	-	-	-	-	-	cca-mir399a1-3p
+UGCCAAAGGAGAAUCACACUG	miRNA_230	GCCAAAG	297	-	-	-	-	cca-mir399-5-3p	-	-	-	-	-	-	-
+UGCCAAAGGAGAAUUGCCCUG	miRNA_18	GCCAAAG	297	car-mir399a-known, car-mir399d-probable, car-mir399e-probable, car-mir399g-probable, car-mir399i-probable	-	car-mir399b, car-mir399d	cca-mir399a, cca-mir399b	cca-mir399-2-3p, cca-mir399-3-3p	-	-	-	cca-mir399	car-mir399b, cca-mir399b	-	cca-mir399a2-3p
+UGCCAAAGGAGAUUUGUCCCG	miRNA_232	GCCAAAG	297	-	-	-	-	cca-mir399-6-3p	-	-	-	-	-	-	-
+UGCCAAAGGAGAAUUGCUCUG	miRNA_246	GCCAAAG	297	-	-	-	-	cca-mir399-1-3p	-	-	-	-	-	-	-
+UGCCAAAGGAGAGUUGCCCU	miRNA_105	GCCAAAG	297	car-mir399f-known	-	car-mir399e, car-mir399f, car-mir399g	cca-mir399e	-	-	-	-	-	-	-	-
+AGCCAAGGAUGAAUUGCCGGC	miRNA_353	GCCAAGG	298	-	-	-	-	cca-mir169d-5p	-	-	-	-	-	-	-
+UGCCAUGUAGGAGCGACGGUU	miRNA_151	GCCAUGU	299	-	cca-mirn6-novel	-	-	-	-	-	-	-	-	-	-
+UGCCCUCAAAGGCUUCCAGU	miRNA_103	GCCCUCA	300	car-mirn14-novel	-	-	-	-	-	-	-	-	-	-	-
+UGCCCUCUUUUCUUCUGUCAAC	miRNA_194	GCCCUCU	301	-	-	-	cca-mirn40	-	-	-	-	cca-mirseq_112	-	-	-
+UGCCUAAGGAGAAUUGCCCUG	miRNA_68	GCCUAAG	302	car-mir399c-known, car-mir399h-known	-	car-mir399c	cca-mir399d	-	-	-	-	cca-mir399	-	-	-
+UGCCUGGCUCCCUGUAUGCC	miRNA_200	GCCUGGC	303	-	-	-	cca-mir160a	-	-	-	-	-	-	-	-
+UGCCUGGCUCCCUGGAUGCC	miRNA_186	GCCUGGC	303	-	-	-	cca-mir160b, cca-mir160c	-	-	-	-	cca-mir160	-	-	-
+UGCCUGGCUCCCUGUAUGCCU	miRNA_450	GCCUGGC	303	-	-	-	-	-	cca-mir160	-	-	-	-	-	-
+UGCCUGGCUCCCUGCAUGCCA	miRNA_381	GCCUGGC	303	-	-	-	-	cca-mir160h-5p	-	-	-	-	-	-	-
+UGCCUGGCUCCCUGUAUGCCAUU	miRNA_379	GCCUGGC	303	-	-	-	-	cca-mir160-5p	-	-	-	-	-	-	-
+UGCCUGGCUCCCUGUAUGCCA	miRNA_47	GCCUGGC	303	car-mir160a-known, car-mir160b-known, car-mir160c-known	-	car-mir160a	-	-	-	-	-	cca-mir160	car-mir160, cca-mir160	-	-
+UGCCUGGCUCCCUGGAUGCCAUC	miRNA_214	GCCUGGC	303	-	-	-	-	cca-mir160a-1-5p, cca-mir160a-2-5p	-	-	-	-	-	-	-
+UGCGCCUGUCUUCUGCGAUA	miRNA_96	GCGCCUG	304	car-mirn17-novel	-	-	-	-	-	-	-	-	-	-	-
+GGCGCGGGGGCCUUGGAAAGG	miRNA_134	GCGCGGG	305	-	cca-mirn13-novel	-	-	-	-	-	-	-	-	-	-
+GGCGCUAUCCUACCUGAGCUU	miRNA_615	GCGCUAU	306	-	-	-	-	-	-	-	-	cca-mir319	-	-	-
+GGCGGAUGUAGCCAAGUGGA	miRNA_156	GCGGAUG	307	-	-	car-mirn45a, car-mirn45b, car-mirn45c, car-mirn45d	-	-	-	-	-	-	-	-	-
+GGCGUCAUCCUUUGGCUAUCC	miRNA_160	GCGUCAU	308	-	-	car-mirn2154a, car-mirn2154b	-	-	-	-	-	-	-	-	-
+GGCGUGGGGGUCUUGGAAAGA	miRNA_78	GCGUGGG	309	car-mirn5a-novel, car-mirn5b-novel	-	-	-	-	-	-	-	-	-	-	-
+CGCUAUCCCUCCUGAGCUUCA	miRNA_248	GCUAUCC	310	-	-	-	-	cca-mir390a-2-3p	-	-	-	-	-	-	-
+CGCUAUCCAUCCUGAGUUUUA	miRNA_333	GCUAUCC	310	-	-	-	-	cca-mir390-3p	-	-	-	-	-	-	car-mir390a2-3p
+CGCUAUCCCUCCUGAGCUUUA	miRNA_331	GCUAUCC	310	-	-	-	-	cca-mir390a-1-3p	-	-	-	-	-	-	car-mir390a1-3p
+AGCUCAAGCUCAAACUCGAGA	miRNA_330	GCUCAAG	311	-	-	-	-	cca-mir6459a-3-5p	-	-	-	-	-	-	-
+AGCUCAAGCUCAAAUUCGAU	miRNA_704	GCUCAAG	311	-	-	-	-	-	-	-	-	-	-	-	cca-mir6459-5p
+AGCUCAAGCUCAAAUUCGAUU	miRNA_329	GCUCAAG	311	-	-	-	-	cca-mir6459a-2-5p	-	-	-	-	-	-	-
+UGCUCACUCUCUAUCUGUCACC	miRNA_372	GCUCACU	312	-	-	-	-	cca-mir156-3p	-	-	-	-	-	-	-
+UGCUCACUCUCUCUCUGUCACC	miRNA_49	GCUCACU	312	car-mir156e-probable, car-mir156i-probable, car-mir156k-probable	-	car-mir5675a, car-mir5675b	-	-	-	-	-	-	-	-	-
+UGCUCAGUCCUCUUCUGUCA	miRNA_636	GCUCAGU	313	-	-	-	-	-	-	-	-	cca-mir169a	-	-	-
+AGCUCCUUGAAGUCCAAUAGA	miRNA_135	GCUCCUU	314	-	cca-mir159-known	-	-	-	-	-	-	-	car-mir159e#, cca-mir159e#	-	-
+AGCUCUGAUACCAACUUAUCCGUU	miRNA_404	GCUCUGA	315	-	-	-	-	cca-mir1863b-2-5p	-	-	-	-	-	-	-
+AGCUCUGAUACCAUGUUAACUCAC	miRNA_419	GCUCUGA	315	-	-	-	-	cca-mir1863b-1-3p	-	-	-	-	-	-	-
+UGCUCUGAUACCACUUGUUGG	miRNA_287	GCUCUGA	315	-	-	-	-	cca-mir845-3p	-	-	-	-	-	-	-
+UGCUCUGCCUCGUCCCCGUCU	miRNA_243	GCUCUGC	316	-	-	-	-	cca-mir408-3p	-	-	-	-	-	-	-
+AGCUGCCGACUCAUUCACUUA	miRNA_144	GCUGCCG	317	-	cca-mir319a-known	-	-	-	-	-	-	-	-	-	-
+UGCUGCUGACUCGUUGGCUC	miRNA_691	GCUGCUG	318	-	-	-	-	-	-	-	-	-	-	car-mir4414	-
+GGCUGGUGAUAUUGACAGAAG	miRNA_475	GCUGGUG	319	-	-	-	-	-	car-mir3516	-	-	-	-	-	-
+UGCUUCUUCAUUUUCCUGUUA	miRNA_298	GCUUCUU	320	-	-	-	-	cca-mir9752-3p	-	-	-	-	-	-	-
+AGCUUUCUUGAGCUUCUUGAUUAGC	miRNA_262	GCUUUCU	321	-	-	-	-	cca-mir3962-2-5p	-	-	-	-	-	-	-
+UGCUUUCUUUUGUUUCUAAUGG	miRNA_125	GCUUUCU	321	-	cca-mir319b-probable	-	-	-	-	-	-	-	-	-	-
+UGCUUUUCCCUUUUCCCUCUC	miRNA_224	GCUUUUC	322	-	-	-	-	cca-mir408b-3p	-	-	-	-	-	-	-
+UGGAACAACAUGGAUGCGAAUGUG	miRNA_541	GGAACAA	323	-	-	-	-	-	-	-	-	cca-mirseq_113	-	-	-
+UGGAAGAAUGUAAGACUUGCC	miRNA_308	GGAAGAA	324	-	-	-	-	cca-mir5020a-3p	-	-	-	-	-	-	-
+AGGAAGUCUCCUUGGCUAGCC	miRNA_180	GGAAGUC	325	-	-	car-mir169c	-	-	-	-	-	-	-	-	-
+UGGACCAAAGUCACCAACACA	miRNA_192	GGACCAA	326	-	-	-	cca-mirn33	-	-	-	-	-	-	-	-
+UGGACGGGGUCGAUGGGCGAUC	miRNA_501	GGACGGG	327	-	-	-	-	-	-	novel_22	-	-	-	-	-
+UGGACUCUUUGUGGCGACAAGG	miRNA_142	GGACUCU	328	-	cca-mirn4-novel	-	cca-mirn17	-	-	-	-	cca-mirseq_114	-	-	-
+UGGACUGAAGGGAGCUCCCUC	miRNA_199	GGACUGA	329	-	-	-	cca-mir159b	-	-	-	-	cca-mir319	-	-	-
+UGGACUGAAGAAAGCUCUCUUU	miRNA_570	GGACUGA	329	-	-	-	-	-	-	-	-	cca-mir319-2-3p	-	-	-
+CGGACUUUGGUAGCCUGAGAUAUG	miRNA_559	GGACUUU	330	-	-	-	-	-	-	-	-	cca-mirseq_79	-	-	-
+UGGAGAAGGGGAGCACGUGCA	miRNA_344	GGAGAAG	331	-	-	-	-	cca-mir164c-5p	-	-	-	-	-	-	-
+UGGAGAAGCAGGGCACGUGCA	miRNA_157	GGAGAAG	331	-	-	car-mir164c, car-mir164d, car-mir164e	cca-mir164a	cca-mir164a-5p	-	-	-	cca-mir164	car-mir164, cca-mir164	-	-
+CGGAGAAGCAGGUCACGUGGA	miRNA_478	GGAGAAG	331	-	-	-	-	-	car-mir164	-	-	-	-	-	-
+UGGAGAAGCAGGGCACAUGCC	miRNA_167	GGAGAAG	331	-	-	car-mir164a, car-mir164b	-	cca-mir164-2-5p	-	-	-	-	-	-	-
+UGGAGAAGCAGGGCACGUGCAA	miRNA_360	GGAGAAG	331	-	-	-	-	cca-mir164-3-5p	-	-	-	-	-	-	-
+UGGAGAUGGUAGUUUGGCAAGA	miRNA_65	GGAGAUG	332	car-mirn9a-novel, car-mirn9b-novel	-	-	-	-	-	-	-	-	-	-	-
+AGGAGGAAAAAUGCCAUUAGUCAU	miRNA_275	GGAGGAA	333	-	-	-	-	cca-mir7504b-5p	-	-	-	-	-	-	-
+UGGAGGCAGCGGUUCAUCGAUC	miRNA_382	GGAGGCA	334	-	-	-	-	cca-mir162a-5p	-	-	-	-	-	-	cca-mir162a-5p
+AGGAGUCAGGUUGGAACAACA	miRNA_131	GGAGUCA	335	-	cca-mirn11-novel	-	-	-	-	-	-	-	-	-	-
+UGGAGUGGAGUGGAGUGGAGUGG	miRNA_684	GGAGUGG	336	-	-	-	-	-	-	-	-	-	-	car-mir1171b-1, car-mir1171b-2	-
+AGGAGUGGAGUGGAGUGGAGUGG	miRNA_693	GGAGUGG	336	-	-	-	-	-	-	-	-	-	-	car-mir1171a	-
+AGGAUGCCGGACUGUGGGUUUGGU	miRNA_645	GGAUGCC	337	-	-	-	-	-	-	-	-	cca-mirseq_51	-	-	-
+GGGAUGGAACCUGAGAACACCGG	miRNA_42	GGAUGGA	338	car-mir398b-known, car-mir398c-known, car-mir398d-known	cca-mir398-known	car-mirn5565	-	-	-	-	-	cca-mirseq_93	-	-	-
+GGGAUGGGUGACCGGGGAAGA	miRNA_35	GGAUGGG	339	car-mirn6a-novel, car-mirn6b-novel, car-mirn6c-novel	-	-	-	-	-	-	-	-	-	-	-
+GGGCAACUAGUCCUCUGGCAGA	miRNA_233	GGCAACU	340	-	-	-	-	cca-mir399-6-5p	-	-	-	-	-	-	-
+GGGCAACUACUCCUUUGGCAG	miRNA_236	GGCAACU	340	-	-	-	-	cca-mir399f-5p	-	-	-	-	-	-	-
+GGGCAACUACUCCUCUGGUAGG	miRNA_91	GGCAACU	340	car-mir399j-probable	-	-	-	-	-	-	-	-	-	-	-
+AGGCACUUUUCUGGUUUUGAAGGC	miRNA_590	GGCACUU	341	-	-	-	-	-	-	-	-	cca-mirseq_52	-	-	-
+AGGCAUGGAAGAAGGUGAGUU	miRNA_456	GGCAUGG	342	-	-	-	-	-	car-mir5020	-	-	-	-	-	-
+UGGCAUGUGCCCUGCUUCUCCA	miRNA_384	GGCAUGU	343	-	-	-	-	cca-mir164-1-5p	-	-	-	-	-	-	-
+GGGCCGUUCUCCUUUGGCAGA	miRNA_33	GGCCGUU	344	car-mir399d-probable, car-mir399e-probable, car-mir399g-probable	-	-	-	-	-	-	-	-	-	-	-
+AGGCUCUAAGGGCUAUAGACUAAG	miRNA_646	GGCUCUA	345	-	-	-	-	-	-	-	-	cca-mirseq_53	-	-	-
+AGGGAGCUCCCUUCAGUCCAAG	miRNA_596	GGGAGCU	346	-	-	-	-	-	-	-	-	cca-mir319-2-5p	-	-	-
+UGGGAGGUCAAGAGUUCAAAUC	miRNA_71	GGGAGGU	347	car-mirn2a-novel, car-mirn2b-novel	-	-	-	-	-	-	-	-	-	-	-
+GGGGCAAACUGUAGACACCAAAUU	miRNA_538	GGGCAAA	348	-	-	-	-	-	-	-	-	cca-mirseq_94	-	-	-
+GGGGCAACAUGAGAACACAU	miRNA_701	GGGCAAC	349	-	-	-	-	-	-	-	-	-	-	-	cca-mir398a-5p
+GGGGCAACAUGAGAACACAUA	miRNA_62	GGGCAAC	349	car-mir398a-known, car-mir398e-known	-	-	-	cca-mir398b-5p	-	-	-	-	-	-	-
+GGGGCGACCUGAGAACACAUU	miRNA_267	GGGCGAC	350	-	-	-	-	cca-mir398-5p	-	-	-	-	-	-	-
+GGGGCGACCUGAGAACACAU	miRNA_702	GGGCGAC	350	-	-	-	-	-	-	-	-	-	-	-	cca-mir398b-5p
+AGGGGAGGGGGCGGGCGG	miRNA_502	GGGGAGG	351	-	-	-	-	-	-	novel_23	-	-	-	-	-
+UGGGGAGGGGGGCGGGGC	miRNA_507	GGGGAGG	351	-	-	-	-	-	-	novel_6	-	-	-	-	-
+UGGGGCUUGGUCGAAGAUAGU	miRNA_309	GGGGCUU	352	-	-	-	-	cca-mir5042-1-3p	-	-	-	-	-	-	-
+UGGGGCUUGGUCGAAGAUAGUU	miRNA_310	GGGGCUU	352	-	-	-	-	cca-mir5042-2-3p	-	-	-	-	-	-	-
+AGGGUAAUUUUGACAUUUUUAG	miRNA_207	GGGUAAU	353	-	-	-	-	cca-mir1438-1-3p, cca-mir1438-2-3p, cca-mir1438-3-5p	-	-	-	-	-	-	-
+AGGGUCAAUGAAGUCCGAUCAAGU	miRNA_647	GGGUCAA	354	-	-	-	-	-	-	-	-	cca-mirseq_54	-	-	-
+UGGGUGGCUUGUGCAAAAUC	miRNA_81	GGGUGGC	355	car-mirn8a-novel, car-mirn8b-novel	-	-	-	-	-	-	-	-	-	-	-
+AGGGUGGGCAGGCUGUUAAAC	miRNA_504	GGGUGGG	356	-	-	-	-	-	-	novel_26	-	-	-	-	-
+GGGGUGGGAGACUGGGGAAGA	miRNA_672	GGGUGGG	356	-	-	-	-	-	-	-	-	-	car-mir482b#, cca-mir482b#	-	-
+UGGGUUGAGUUGAGUUGAGUUGAG	miRNA_320	GGGUUGA	357	-	-	-	-	cca-mir5653-2-3p	-	-	-	-	-	-	-
+UGGGUUGAGUUGGAUUGACUUGGC	miRNA_319	GGGUUGA	357	-	-	-	-	cca-mir5653-1-3p	-	-	-	-	-	-	-
+AGGUACUUUUCUUGUUUUGAAGGC	miRNA_595	GGUACUU	358	-	-	-	-	-	-	-	-	cca-mirseq_55	-	-	-
+AGGUAUUGAUGCGCCUCAAUC	miRNA_75	GGUAUUG	359	car-mir171a-probable, car-mir171f-probable	-	-	-	cca-mir171-9-5p	-	-	-	-	-	-	-
+AGGUCACGAGUUCGAGUCUC	miRNA_503	GGUCACG	360	-	-	-	-	-	-	novel_24	-	-	-	-	-
+AGGUCAUCUAGCAGCUUCAAU	miRNA_24	GGUCAUC	361	car-mir167d-known, car-mir167j-known, car-mir167k-known, car-mir167l-known	-	-	-	-	-	-	-	-	-	-	-
+CGGUCUUGUAGAUCCAAUGGU	miRNA_584	GGUCUUG	362	-	-	-	-	-	-	-	-	cca-mirseq_80	-	-	-
+AGGUGCAGAUGCUGAUGCAG	miRNA_314	GGUGCAG	363	-	-	-	-	cca-mir530-3p	-	-	-	-	-	-	-
+AGGUGCAGAUGCUGAUGCAGA	miRNA_205	GGUGCAG	363	-	-	-	cca-mir530a	-	-	-	-	cca-mirseq_135	-	-	-
+AGGUGGGCAUACUGCCAACU	miRNA_114	GGUGGGC	364	car-mir394-probable	-	-	-	cca-mir394-3p	-	-	-	-	-	-	-
+CGGUGUCAUCGUCCUGCGUUAAG	miRNA_141	GGUGUCA	365	-	cca-mirn3-novel	-	-	-	-	-	-	-	-	-	-
+CGGUUCAAUAAAGCUGUGGGA	miRNA_618	GGUUCAA	366	-	-	-	-	-	-	-	-	cca-mir396	-	-	-
+UGGUUGCCCGAGAGGGCAGGC	miRNA_118	GGUUGCC	367	car-mirn14-novel	-	-	-	-	-	-	-	-	-	-	-
+AGUAACACUGAACGUUAAGGCGGU	miRNA_648	GUAACAC	368	-	-	-	-	-	-	-	-	cca-mirseq_56	-	-	-
+GGUAACCCGCUGAACCUU	miRNA_497	GUAACCC	369	-	-	-	-	-	-	novel_11	-	-	-	-	-
+GGUAUCAUACCAUAUUUGCUGC	miRNA_461	GUAUCAU	370	-	-	-	-	-	car-mir5670	-	-	-	-	-	-
+AGUCACGGUUGAAGAAAGGGAAGG	miRNA_649	GUCACGG	371	-	-	-	-	-	-	-	-	cca-mirseq_57	-	-	-
+GGUCAUGCUCUGACAGCCUCACU	miRNA_339	GUCAUGC	372	-	-	-	-	cca-mir167-1-3p	-	-	-	-	-	-	-
+UGUCGCAGAUGACUUUCGCAU	miRNA_489	GUCGCAG	373	-	-	-	-	-	car-mir1919	-	-	-	-	-	-
+UGUCGCAGGAGACUGGCGCCU	miRNA_164	GUCGCAG	373	-	-	car-mirn5562, car-mirn5563	cca-mirn30	-	-	-	-	cca-mirseq_115	-	-	-
+UGUCGCAGGUGACUUUCGCCU	miRNA_391	GUCGCAG	373	-	-	-	-	cca-mir1919-5p	-	-	-	-	-	-	-
+UGUCGCAGGAGCAAUGGCGCUU	miRNA_340	GUCGCAG	373	-	-	-	-	cca-mir3627-2-5p	-	-	-	-	-	-	-
+UGUCGCAGGAGGAAUGGCACC	miRNA_580	GUCGCAG	373	-	-	-	-	-	-	-	-	cca-mirseq_116	-	-	-
+AGUGAAUGAUGCGGGAGAUAA	miRNA_145	GUGAAUG	374	-	cca-mir319a-known	-	-	-	-	-	-	-	-	-	-
+CGUGAUACUGGUUGCGGCUCAUA	miRNA_79	GUGAUAC	375	car-mir479a-known, car-mir479b-known	-	-	-	-	cca-mir479	-	-	-	car-mir479#, cca-mir479#	-	-
+UGUGAUAUUGGUCCGGUUCACU	miRNA_425	GUGAUAU	376	-	-	-	-	cca-mir171-3-5p	-	-	-	-	-	-	-
+GGUGCAAGGAGAGGACAGCCGAGG	miRNA_37	GUGCAAG	377	car-mirn10a-novel, car-mirn10b-novel, car-mirn10c-novel	-	-	-	-	-	-	-	-	-	-	-
+GGUGCCAUUCCUCCUGCGACAC	miRNA_417	GUGCCAU	378	-	-	-	-	cca-mir3627-2-3p	-	-	-	-	-	-	-
+GGUGGAUCAAUGAACCCAGCUC	miRNA_324	GUGGAUC	379	-	-	-	-	cca-mir6188-3p	-	-	-	-	-	-	-
+AGUGGCCUUCUACAUUGUUGUAGC	miRNA_650	GUGGCCU	380	-	-	-	-	-	-	-	-	cca-mirseq_58	-	-	-
+UGUGUUCUCAGGUCGCCCCUG	miRNA_63	GUGUUCU	381	car-mir398a-known, car-mir398e-known	-	-	-	cca-mir398b-3p	-	-	-	cca-mir398	car-mir398b, cca-mir398b	-	cca-mir398a-3p
+UGUGUUCUCAUGUUGCCCCUG	miRNA_266	GUGUUCU	381	-	-	-	-	cca-mir398-3p	-	-	-	-	-	-	cca-mir398b-3p
+UGUGUUCUCAGGUCACCCCUU	miRNA_53	GUGUUCU	381	car-mir398b-known, car-mir398c-known, car-mir398d-known	cca-mir398-known	-	cca-mir398a	cca-mir398a-3p	-	-	-	-	car-mir398a, cca-mir398a	car-mir398	car-mir398a-3p
+UGUGUUUGGAUUGUAUUUUCC	miRNA_607	GUGUUUG	382	-	-	-	-	-	-	-	-	cca-mirseq_117	-	-	-
+UGUUAUUUCAACGGUUUUGUUA	miRNA_400	GUUAUUU	383	-	-	-	-	cca-mir2657-3p	-	-	-	-	-	-	-
+AGUUCACCCAAGCAGUUCAG	miRNA_617	GUUCACC	384	-	-	-	-	-	-	-	-	cca-mir395	-	-	-
+UGUUGAAUUGUAUACAUAAUG	miRNA_474	GUUGAAU	385	-	-	-	-	-	car-mir3521	-	-	-	-	-	-
+GGUUGAGUGAAUGAUGCGGGAG	miRNA_561	GUUGAGU	386	-	-	-	-	-	-	-	-	cca-nmir-1-3p	-	-	-
+UGUUGGCACGGUUCAAUCACA	miRNA_29	GUUGGCA	387	car-mir171e-probable, car-mir171g-probable, car-mir171j-probable, car-mir171n-probable	-	-	-	cca-mir171-4-5p	-	-	-	-	-	-	-
+AGUUUCAGUAAGACAAUUGUG	miRNA_133	GUUUCAG	388	-	cca-mirn12-novel	-	-	-	-	-	-	-	-	-	-
+GGUUUGUGCGUGAAUCUAACG	miRNA_23	GUUUGUG	389	car-mir403a-known, car-mir403b-known, car-mir403c-known, car-mir403d-known	-	-	-	-	-	-	-	-	-	-	-
+UGUUUUGAGUGUUUGAUAAAUG	miRNA_210	GUUUUGA	390	-	-	-	-	cca-mir5780-3p, cca-mir5780d-3-3p, cca-mir5780d-4-3p	-	-	-	-	-	-	-
+UUAAGAUCUGAAUCCAUUAAAUUU	miRNA_630	UAAGAUC	391	-	-	-	-	-	-	-	-	cca-mirseq_118	-	-	-
+CUACCGAUGCCACUAAGUCCCA	miRNA_513	UACCGAU	392	-	-	-	-	-	-	-	car-mir2118a	-	-	-	-
+UUAGAACUCUUUUAUUGUUAUC	miRNA_642	UAGAACU	393	-	-	-	-	-	-	-	-	cca-mirseq_119	-	-	-
+AUAGAUCCAAUGAUCCAGAUUGUG	miRNA_631	UAGAUCC	394	-	-	-	-	-	-	-	-	cca-mirseq_59	-	-	-
+UUAGAUUCACGCACAAACCUG	miRNA_241	UAGAUUC	395	-	-	-	-	cca-mir403a-3p	-	-	-	-	-	-	-
+UUAGAUUCACGCACAAACUCG	miRNA_25	UAGAUUC	395	car-mir403a-known, car-mir403b-known, car-mir403c-known, car-mir403d-known	-	car-mir403a, car-mir403b, car-mir403c	cca-mir403a	cca-mir403-3p	-	-	-	cca-mir403	car-mir403, cca-mir403	-	-
+GUAGCAUCAUCAAGAUUCACA	miRNA_685	UAGCAUC	396	-	-	-	-	-	-	-	-	-	-	car-mir172c	-
+AUAGGUCUGUCACAUUUAGUGC	miRNA_581	UAGGUCU	397	-	-	-	-	-	-	-	-	cca-mirseq_60	-	-	-
+UUAGUGCUUGAGAGCUUUAGC	miRNA_654	UAGUGCU	398	-	-	-	-	-	-	-	-	cca-mirseq_120	-	-	-
+CUAGUUUGAGGGAUUGGAUUGA	miRNA_465	UAGUUUG	399	-	-	-	-	-	car-mir6151	-	-	-	-	-	-
+UUAUACACUAUUGGACUUGGAUGC	miRNA_674	UAUACAC	400	-	-	-	-	-	-	-	-	-	car-mir-seq-1*, cca-mir-seq-1*	-	-
+UUAUACAGAGAAACCGCGGUUG	miRNA_111	UAUACAG	401	car-mirn13-novel	cca-mirn7-novel	car-mir7122a	cca-mir7122a	cca-mir7122a-5p	-	-	-	cca-mirseq_121	-	-	car-mir7122a-5p
+AUAUUAAAACUAAACAUGAACAAA	miRNA_292	UAUUAAA	402	-	-	-	-	cca-mir8709a-3p	-	-	-	-	-	-	-
+UUAUUCUACCCUAAUACCUAU	miRNA_130	UAUUCUA	403	-	cca-mirn11-novel	-	-	-	-	-	-	-	-	-	-
+CUAUUGAGCCGUGCCAAUAUC	miRNA_574	UAUUGAG	404	-	-	-	-	-	-	-	-	cca-mir171-2-3p	-	-	-
+AUAUUGCUCUGAUUCCCCAAAAAU	miRNA_281	UAUUGCU	405	-	-	-	-	cca-mir7997c-3p	-	-	-	-	-	-	-
+GUAUUUGGCAAAUCGCAUGGUCUG	miRNA_578	UAUUUGG	406	-	-	-	-	-	-	-	-	cca-mirseq_95	-	-	-
+UUCAAGGAAGCUGUGGGAAG	miRNA_67	UCAAGGA	407	car-mir396a-known, car-mir396h-known	cca-mir396-known	-	-	-	-	-	-	cca-mir396-3p	-	-	-
+AUCAUGCUGGCAGCUUCAACUGAU	miRNA_338	UCAUGCU	408	-	-	-	-	cca-mir167-2-3p	-	-	-	-	-	-	car-mir167a1-3p
+AUCAUGCUAUCCCUUUGGAUA	miRNA_670	UCAUGCU	408	-	-	-	-	-	-	-	-	-	car-mir393#, cca-mir393#	-	-
+GUCAUGCUCUGACAGCCUCACU	miRNA_11	UCAUGCU	408	car-mir167b-probable, car-mir167c-probable, car-mir167e-probable, car-mir167f-probable, car-mir167g-probable, car-mir167i-probable	-	-	-	-	-	-	-	-	-	-	-
+AUCAUGCUAUCCUUUUGGAUA	miRNA_250	UCAUGCU	408	-	-	-	-	cca-mir393a-3p	-	-	-	-	-	-	-
+AUCAUGCUGGCAGCUUCAACUACG	miRNA_345	UCAUGCU	408	-	-	-	-	cca-mir167h-3p	-	-	-	-	-	-	-
+AUCAUGCUAUCCCUUUGGAU	miRNA_708	UCAUGCU	408	-	-	-	-	-	-	-	-	-	-	-	car-mir393a-3p
+AUCAUGCUAUCCUUUUGGAU	miRNA_148	UCAUGCU	408	-	cca-mir393-known	-	cca-mirn32	-	-	-	-	-	-	-	-
+AUCAUGUGGUAGCUUCACC	miRNA_97	UCAUGUG	409	car-mir167h-known	-	-	-	-	-	-	-	-	-	-	-
+UUCAUUUCUUCACUUUUCUAU	miRNA_14	UCAUUUC	410	car-mirn1a-novel, car-mirn1b-novel, car-mirn1c-novel, car-mirn1d-novel, car-mirn1e-novel	-	-	-	-	-	-	-	cca-mirseq_122	-	-	-
+AUCCAAUGAUGCAGGAGCCGG	miRNA_412	UCCAAUG	411	-	-	-	-	cca-mir319c-1-5p	-	-	-	-	-	-	-
+UUCCACAGCUUUCUUGAACUU	miRNA_1	UCCACAG	412	car-mir396a-known, car-mir396b-probable, car-mir396d-probable, car-mir396e-probable, car-mir396f-probable, car-mir396g-probable, car-mir396h-known, car-mir396i-probable, car-mir396j-probable, car-mir396k-probable, car-mir396l-probable	cca-mir396-known	car-mir396a, car-mir396b, car-mir396c, car-mir396d	cca-mir396a, cca-mir396b	cca-mir396b-1-5p, cca-mir396b-2-5p	-	novel_5	car-mir396c	cca-mir396	car-mir396a, cca-mir396a	-	-
+UUCCACAGCUUUCUUGAACUG	miRNA_115	UCCACAG	412	car-mir396c-known	-	car-mir396e, car-mir396f	cca-mir396c	cca-mir396a-5p	-	-	-	cca-mir396	car-mir396b, cca-mir396b	-	cca-mir396a-5p
+UUCCACAGGCUUUCUUGAACGA	miRNA_263	UCCACAG	412	-	-	-	-	cca-mir396c-3p	-	-	-	-	-	car-mir396e	-
+UUCCACAGCUUUCUUGAACU	miRNA_601	UCCACAG	412	-	-	-	-	-	-	-	-	cca-mir396-5p	-	-	-
+UUCCAUAGCUUUCUUGAACUG	miRNA_668	UCCAUAG	413	-	-	-	-	-	-	-	-	-	car-mir396c, cca-mir396c	-	-
+UUCCCUAGUCCUCCCAUCCCGG	miRNA_34	UCCCUAG	414	car-mirn6a-novel, car-mirn6b-novel, car-mirn6c-novel	-	car-mirn5553, car-mirn5555, car-mirn5556, car-mirn5557	cca-mirn13, cca-mirn14	-	-	-	-	cca-mirseq_123	-	-	-
+AUCCGGAUCGUAGGAUCGUACGAU	miRNA_604	UCCGGAU	415	-	-	-	-	-	-	-	-	cca-mirseq_61	-	-	-
+AUCCGGUCGAUUUUGAAUAAAUC	miRNA_563	UCCGGUC	416	-	-	-	-	-	-	-	-	cca-mirseq_62	-	-	-
+UUCCUAAAGCUGUUAAACAAC	miRNA_190	UCCUAAA	417	-	-	-	cca-mirn22	-	-	-	-	-	-	-	-
+GUCCUCAGGAUACAGAUUACC	miRNA_28	UCCUCAG	418	car-mir2111a-probable, car-mir2111b-probable, car-mir2111c-probable, car-mir2111d-probable	-	-	-	-	-	-	-	-	-	-	-
+CUCCUCCUGCCUCUCCUCGUC	miRNA_623	UCCUCCU	419	-	-	-	-	-	-	-	-	cca-mir854	-	-	-
+CUCGACUCGGCUCGUUUGCAGCCC	miRNA_536	UCGACUC	420	-	-	-	-	-	-	-	-	cca-mirseq_81	-	-	-
+CUCGGACCAGGCUUCAUUCCC	miRNA_680	UCGGACC	421	-	-	-	-	-	-	-	-	-	car-mir166c, cca-mir166c	-	-
+CUCGGGAACAAGCAGAGCAUC	miRNA_480	UCGGGAA	422	-	-	-	-	-	cra-mir408	-	-	-	-	-	-
+AUCGGUCAGUGGGAUUAAACCCGA	miRNA_564	UCGGUCA	423	-	-	-	-	-	-	-	-	cca-mirseq_63	-	-	-
+UUCGUUGUCUGUUCGACCUGA	miRNA_511	UCGUUGU	424	-	-	-	-	-	-	-	car-mir858	-	-	-	-
+UUCUACCCACAGGAAACUGAA	miRNA_476	UCUACCC	425	-	-	-	-	-	car-mir841	-	-	-	-	-	-
+CUCUCUGCCUACGUUCGGACGCAG	miRNA_547	UCUCUGC	426	-	-	-	-	-	-	-	-	cca-mirseq_82	-	-	-
+UUCUGAAAUGUUUGGCUUUGCUUU	miRNA_318	UCUGAAA	427	-	-	-	-	cca-mir5648-5p	-	-	-	-	-	-	-
+CUCUGUCGCAGGUGACUUUGGC	miRNA_51	UCUGUCG	428	car-mirn4a-novel, car-mirn4b-novel, car-mirn4c-novel	-	car-mirn5569	-	-	-	-	-	-	-	-	-
+AUCUGUUGGAUCUACUUGGAG	miRNA_487	UCUGUUG	429	-	-	-	-	-	car-mir862	-	-	-	-	-	-
+CUCUUCUUCCUUUUUCUCAUC	miRNA_628	UCUUCUU	430	-	-	-	-	-	-	-	-	cca-mir854b	-	-	-
+AUGAAAGAGGAUGCUAUUGGA	miRNA_464	UGAAAGA	431	-	-	-	-	-	car-mir6021	-	-	-	-	-	-
+GUGAAAGAGGUUGAAGAAAG	miRNA_626	UGAAAGA	431	-	-	-	-	-	-	-	-	cca-mir838	-	-	-
+AUGAAGGUCAGCAUCAUAGC	miRNA_294	UGAAGGU	432	-	-	-	-	cca-mir902a-3p	-	-	-	-	-	-	-
+AUGAAGUGUUUUGGAGUACUU	miRNA_257	UGAAGUG	433	-	-	-	-	cca-mir395h-5p	-	-	-	-	-	-	-
+GUGAAGUGUUUUGGGAAGCUA	miRNA_258	UGAAGUG	433	-	-	-	-	cca-mir395t-1-3p	-	-	-	-	-	-	-
+GUGAAGUGUUUGGGGAAACUA	miRNA_259	UGAAGUG	433	-	-	-	-	cca-mir395t-2-3p	-	-	-	-	-	-	-
+GUGAAGUGUUUGGAGAAGCUA	miRNA_260	UGAAGUG	433	-	-	-	-	cca-mir395x-5p	-	-	-	-	-	-	-
+GUGAAGUGUUCGAGGGAACUC	miRNA_256	UGAAGUG	433	-	-	-	-	cca-mir395b-2-3p	-	-	-	-	-	-	-
+GUGAAGUGUUUGGGGGAACUC	miRNA_255	UGAAGUG	433	-	-	-	-	cca-mir395b-1-3p	-	-	-	-	-	-	-
+CUGAAGUGUUUGGGGGAACUC	miRNA_181	UGAAGUG	433	-	-	-	cca-mir395a, cca-mir395b, cca-mir395c, cca-mir395d, cca-mir395e, cca-mir395f, cca-mir395g, cca-mir395h, cca-mir395i, cca-mir395j	-	-	-	car-mir395a	cca-mir395	car-mir395, cca-mir395	-	-
+CUGAAGUGUUCGGGGGAACUC	miRNA_60	UGAAGUG	433	car-mir395a-known, car-mir395b-known	-	car-mir395b	-	-	-	-	-	-	-	-	-
+CUGAAGUGUUUGGGGGAACUCC	miRNA_209	UGAAGUG	433	-	-	-	-	cca-mir395a-1-3p, cca-mir395a-2-3p, cca-mir395a-3-3p	-	-	-	cca-mir395-2-3p	-	-	cca-mir395a-3p
+UUGACAGAAGAGAGAGAGCAUA	miRNA_692	UGACAGA	434	-	-	-	-	-	-	-	-	-	-	car-mir156f	-
+UUGACAGAAGAUAGAGAGCAC	miRNA_6	UGACAGA	434	car-mir156a-known, car-mir156b-known, car-mir156c-known, car-mir156d-known, car-mir156f-known, car-mir156g-known, car-mir156h-known, car-mir156j-known	-	car-mir156a, car-mir156b, car-mir156c, car-mir156d, car-mir156f	cca-mir156a, cca-mir156b	cca-mir157-5p, cca-mir157a-1-5p, cca-mir157a-2-5p	-	-	-	cca-mir156	car-mir157, cca-mir157	-	-
+UUGACAGAAGAGAGAGAGCAC	miRNA_126	UGACAGA	434	-	cca-mir156-probable	-	-	-	-	-	-	-	-	-	-
+UUGACAGAAGAGAGAGAGCACA	miRNA_374	UGACAGA	434	-	-	-	-	cca-mir156f-5p	-	-	-	-	-	-	-
+UUGAGCCGUGCCAAUAUCACGA	miRNA_675	UGAGCCG	435	-	-	-	-	-	-	-	-	-	car-mir171d, cca-mir171d	-	-
+AUGAGCCGAACCAAUAUCACU	miRNA_438	UGAGCCG	435	-	-	-	-	cca-mir171f-3p	-	-	-	-	-	-	car-mir171f-3p, cca-mir171f-3p
+UUGAGCCGUGCCAAUAUC	miRNA_429	UGAGCCG	435	-	-	-	-	cca-mir171-7-3p	-	-	-	-	-	-	-
+UUGAGCCGCGCCAAUAUCACU	miRNA_72	UGAGCCG	435	car-mir171b-probable, car-mir171h-probable	-	car-mir170k	-	-	-	-	-	-	car-mir171c, cca-mir171c	-	-
+UUGAGCCGCGUCAAUAUCUCU	miRNA_76	UGAGCCG	435	car-mir171a-probable, car-mir171f-probable	-	car-mir170e	cca-mir170e	-	-	-	-	-	-	-	-
+UUGAGGCGCAUCAAUACCUCU	miRNA_436	UGAGGCG	436	-	-	-	-	cca-mir171b-2-3p	-	-	-	-	-	-	-
+AUGAGUUUCUUCAAAUCAUUU	miRNA_399	UGAGUUU	437	-	-	-	-	cca-mir2642-3p	-	-	-	-	-	-	-
+AUGAUCUUUUAGAGUACUUUG	miRNA_565	UGAUCUU	438	-	-	-	-	-	-	-	-	cca-mirseq_64	-	-	-
+AUGAUGAUGAUGAUGAUGAAU	miRNA_694	UGAUGAU	439	-	-	-	-	-	-	-	-	-	-	car-mir5658b	-
+AUGAUGAUGAUGAUGAUGAGC	miRNA_321	UGAUGAU	439	-	-	-	-	cca-mir5658-3p	-	-	-	-	-	-	-
+AUGAUGAUGAUGAUGAUGACA	miRNA_690	UGAUGAU	439	-	-	-	-	-	-	-	-	-	-	car-mir5658a	-
+CUGAUGAUGUAUACACUGUC	miRNA_138	UGAUGAU	439	-	cca-mirn2-novel	-	-	-	-	-	-	-	-	-	-
+UUGCAAGUGCUGGAGAGGACUGCA	miRNA_453	UGCAAGU	440	-	-	-	-	-	cca-mir4386	-	-	-	-	-	-
+GUGCAAUCCUCCCUGUGGCAUG	miRNA_69	UGCAAUC	441	car-mir399c-known, car-mir399h-known	-	-	-	-	-	-	-	-	-	-	-
+GUGCAAUUCUCCUUUGGCACA	miRNA_85	UGCAAUU	442	car-mir399i-probable	-	-	-	-	-	-	-	-	-	-	-
+GUGCACUGCCUCUUCCCUGGC	miRNA_198	UGCACUG	443	-	-	-	cca-mir408a	-	-	-	-	cca-mir408	-	-	-
+UUGCAUACGCGCCUGAAUCGG	miRNA_39	UGCAUAC	444	car-mir6149a-known, car-mir6149b-known, car-mir6149c-probable	-	-	-	-	-	-	-	cca-mirseq_124	-	-	-
+UUGCCAAAGGAGAAUUGCUCUG	miRNA_100	UGCCAAA	445	car-mir399b-known	-	-	-	-	-	-	-	-	-	-	-
+UUGCCAGACCUCCCAUCCCAUA	miRNA_82	UGCCAGA	446	car-mirn9a-novel, car-mirn9b-novel	-	car-mirn5564, car-mirn5566	cca-mirn12	-	-	-	-	cca-mirseq_125	-	-	-
+CUGCCAUCUCAUGCAUUCG	miRNA_123	UGCCAUC	447	-	cca-mirn9-novel	-	-	-	-	-	-	-	-	-	-
+GUGCUCUCUCUCUUCUGUCA	miRNA_605	UGCUCUC	448	-	-	-	-	-	-	-	-	cca-mir 156	-	-	-
+UUGCUUAAAGAUGUUCUAUCC	miRNA_471	UGCUUAA	449	-	-	-	-	-	car-mir8170	-	-	-	-	-	-
+AUGGAACCGCAUGAAUUCAAAUG	miRNA_543	UGGAACC	450	-	-	-	-	-	-	-	-	cca-mirseq_65	-	-	-
+AUGGAAUAUAUGACAAAGGUGG	miRNA_689	UGGAAUA	451	-	-	-	-	-	-	-	-	-	-	car-mir5532	-
+AUGGACGAGUUUGGCUUUCUAACC	miRNA_566	UGGACGA	452	-	-	-	-	-	-	-	-	cca-mirseq_66	-	-	-
+UUGGACUGAAGGGAGCUCCCC	miRNA_408	UGGACUG	453	-	-	-	-	cca-mir319a-1-3p	-	-	-	-	-	-	-
+UUGGACUGAAGGGAGCUCCCU	miRNA_155	UGGACUG	453	-	-	car-mir159b, car-mir159c, car-mir159d, car-mir159e, car-mir159f, car-mir159g, car-mir159h, car-mir159i	-	cca-mir319-1-3p, cca-mir319a-3-3p	-	-	-	cca-mir319	car-mir319, cca-mir319	-	-
+UUGGACUGAAGGGUUUCCUUC	miRNA_202	UGGACUG	453	-	-	-	cca-mir319a	cca-mir319c-1-3p	-	-	-	cca-mir319	-	-	car-mir319-3p
+UUGGACUGAAGGGAGCUCCC	miRNA_169	UGGACUG	453	-	-	car-mir159a	cca-mir159c, cca-mir159d, cca-mir159f	-	-	-	-	-	-	-	cca-mir319a-3p
+UUGGACUUGAGAUUUGGAGGU	miRNA_405	UGGACUU	454	-	-	-	-	cca-mir2873b-2-5p	-	-	-	-	-	-	-
+UUGGACUUGAGAUUUAGAAUA	miRNA_403	UGGACUU	454	-	-	-	-	cca-mir2873b-1-5p	-	-	-	-	-	-	-
+GUGGAGCAUCAUCAAGAUUCACGA	miRNA_446	UGGAGCA	455	-	-	-	-	cca-mir172d-1-5p	-	-	-	-	-	-	-
+UUGGAGUGAAGGGAGCUCCAG	miRNA_378	UGGAGUG	456	-	-	-	-	cca-mir159b-3p	-	-	-	-	-	-	-
+AUGGAUGAUGAUAAUCUCUGAAAU	miRNA_567	UGGAUGA	457	-	-	-	-	-	-	-	-	cca-mirseq_67	-	-	-
+AUGGCAUCAUCUUGUUGGAGGU	miRNA_472	UGGCAUC	458	-	-	-	-	-	cca-mir8172	-	-	-	-	-	-
+UUGGCAUUCUGUCGACCUUCAU	miRNA_254	UGGCAUU	459	-	-	-	-	cca-mir394a-5p	-	-	-	-	-	-	-
+UUGGCAUUCUGUCCACCUCCAU	miRNA_253	UGGCAUU	459	-	-	-	-	cca-mir394-5p	-	-	-	-	-	-	-
+UUGGCAUUCUGUCCACCUCC	miRNA_113	UGGCAUU	459	car-mir394-probable	-	car-mir394a	cca-mir394a	-	-	-	-	-	car-mir394, cca-mir394	-	-
+UUGGGGUUUGGAAAUCAAGUU	miRNA_415	UGGGGUU	460	-	-	-	-	cca-mir3439-5p	-	-	-	-	-	-	-
+AUGUAAUUGAUUCAAUUGAGG	miRNA_673	UGUAAUU	461	-	-	-	-	-	-	-	-	-	car-mir8697#, cca-mir8697#	-	-
+UUGUACAAAUUUAAUUGUAUA	miRNA_307	UGUACAA	462	-	-	-	-	cca-mir5014a-5p	-	-	-	-	-	-	-
+GUGUAGCAUCAUCAAGAUUCACA	miRNA_706	UGUAGCA	463	-	-	-	-	-	-	-	-	-	-	-	car-mir172d-5p
+GUGUAGCAUCAUCAAGAUUCACAU	miRNA_448	UGUAGCA	463	-	-	-	-	cca-mir172d-2-5p	-	-	-	-	-	-	-
+CUGUCAAGGAUUGCCUCUUGC	miRNA_147	UGUCAAG	464	-	cca-mirn8-novel	-	cca-mirn34	-	-	-	-	-	-	-	-
+UUGUCGCAGGAGAAAUGGCACU	miRNA_177	UGUCGCA	465	-	-	car-mir3627a	-	-	-	-	-	cca-mirseq_126	-	-	-
+UUGUCGCAGGAGAUAUGGCACU	miRNA_416	UGUCGCA	465	-	-	-	-	cca-mir3627-1-5p	-	-	-	-	-	-	-
+GUGUCGGAUCUAUGGGGAGGCUUG	miRNA_582	UGUCGGA	466	-	-	-	-	-	-	-	-	cca-mirseq_96	-	-	-
+UUGUGAUGUGAAUGAUUACA	miRNA_392	UGUGAUG	467	-	-	-	-	cca-mir2105-3p	-	-	-	-	-	-	-
+GUGUGAUUCUCCUUUGGCAUG	miRNA_89	UGUGAUU	468	car-mir399a-known	-	-	-	cca-mir399-2-5p	-	-	-	-	-	-	-
+CUGUGGAACCUCAUGCUU	miRNA_505	UGUGGAA	469	-	-	-	-	-	-	novel_27	-	-	-	-	-
+UUGUGGCCACCAAGUACCCGAG	miRNA_143	UGUGGCC	470	-	cca-mirn4-novel	-	-	-	-	-	-	-	-	-	-
+UUGUUGUAGACUGAUUUAGCA	miRNA_184	UGUUGUA	471	-	-	-	cca-mirn25, cca-mirn26, cca-mirn28	-	-	-	-	-	-	-	-
+AUUAAGAGUAAAUAGUGGACGUGG	miRNA_515	UUAAGAG	472	-	-	-	-	-	-	-	-	cca-mirseq_68	-	-	-
+CUUAAUCUAGAUCUGAAUGGAAGC	miRNA_544	UUAAUCU	473	-	-	-	-	-	-	-	-	cca-mirseq_83	-	-	-
+CUUACCGAGGCCAGGCAUGCCC	miRNA_17	UUACCGA	474	car-mirn7a-novel, car-mirn7b-novel, car-mirn7c-novel, car-mirn7d-novel, car-mirn7e-novel	-	car-mirn5547, car-mirn5550	-	-	-	-	-	-	-	-	-
+GUUAGAGAGAGAGAGAGAGAG	miRNA_327	UUAGAGA	475	-	-	-	-	cca-mir6281-3p	-	-	-	-	-	-	-
+UUUAGCAGUAGAGAUGGAUGG	miRNA_273	UUAGCAG	476	-	-	-	-	cca-mir7502f-3p	-	-	-	-	-	-	-
+UUUAUGAGAGAUCUUUCCAAC	miRNA_290	UUAUGAG	477	-	-	-	-	cca-mir8578-5p	-	-	-	-	-	-	-
+AUUAUGGACGUGGGACCCACUAGU	miRNA_529	UUAUGGA	478	-	-	-	-	-	-	-	-	cca-mirseq_69	-	-	-
+UUUAUGGAACAGAGGGAGUAG	miRNA_434	UUAUGGA	478	-	-	-	-	cca-mir174e-3p	-	-	-	-	-	-	-
+UUUCAAAAGGGUUUCUGAGGAUU	miRNA_655	UUCAAAA	479	-	-	-	-	-	-	-	-	cca-mirseq_127	-	-	-
+UUUCAAAUAUCUUUGGAGAUU	miRNA_283	UUCAAAU	480	-	-	-	-	cca-mir8044-5p	-	-	-	-	-	-	-
+GUUCAAGAAAGCUGUGGGAAG	miRNA_116	UUCAAGA	481	car-mir396d-probable	-	-	-	-	-	-	-	-	-	-	-
+GUUCAAGAAAGCUGUGGAAUA	miRNA_699	UUCAAGA	481	-	-	-	-	-	-	-	-	-	-	-	cca-mir396g-3p
+GUUCAAGAAAGCUGUGGAAAA	miRNA_211	UUCAAGA	481	-	-	-	-	cca-mir396-1-3p, cca-mir396-2-3p	-	-	-	-	-	-	-
+GUUCAAUAAAGCUGUGGGAUG	miRNA_101	UUCAAUA	482	car-mir396c-known	-	-	-	cca-mir396a-3p	-	-	-	-	-	-	cca-mir396a-3p
+UUUCCAAAGCUACUUAUGAACUGU	miRNA_518	UUCCAAA	483	-	-	-	-	-	-	-	-	cca-mirseq_128	-	-	-
+UUUCCAAUUCCGGGCAUGCCAA	miRNA_98	UUCCAAU	484	car-mirn18-novel	-	-	-	-	-	-	-	-	-	-	-
+UUUCCAAUUCCGGGCAUGCCGA	miRNA_38	UUCCAAU	484	car-mirn12a-novel, car-mirn12b-novel, car-mirn12c-novel	-	-	-	-	-	-	-	-	car-mir8558, cca-mir8558	-	-
+UUUCCCAAUCCACCCAUACCGA	miRNA_170	UUCCCAA	485	-	-	car-mirn5567	cca-mirn11	-	-	-	-	cca-mirseq_129	-	-	-
+CUUCCCAAACCUCCCAUUUCCU	miRNA_305	UUCCCAA	485	-	-	-	-	cca-mir482b-1-3p	-	-	-	-	-	-	-
+UUUCCCAGUCCUCCCAUUCCUA	miRNA_204	UUCCCAG	486	-	-	-	cca-mir482a	-	-	-	-	-	-	-	-
+UUUCCCAGGCCUCCCAUGCCGG	miRNA_77	UUCCCAG	486	car-mirn5a-novel, car-mirn5b-novel	cca-mirn13-novel	car-mir1448a, car-mir1448b	cca-mir1448a	-	-	-	-	-	car-mir482c#, cca-mir482c#	-	-
+UUUCCCAGACCUCCCGUGCCGG	miRNA_193	UUCCCAG	486	-	-	-	cca-mirn36	-	-	-	-	-	-	-	-
+CUUCCCGGUCUAGGAGCUCCU	miRNA_197	UUCCCGG	487	-	-	-	cca-mirn10	-	-	-	-	-	-	-	-
+GUUCCCUCAGAACACUUCACU	miRNA_93	UUCCCUC	488	car-mir395a-known	-	-	-	-	-	-	-	cca-mir395-1-5p	-	-	-
+GUUCCCUCAGAACACUUCACUG	miRNA_94	UUCCCUC	488	car-mir395b-known	-	-	-	-	-	-	-	-	-	-	-
+GUUCCCUUGAACACUUCACUU	miRNA_179	UUCCCUU	489	-	-	car-mir395a	-	-	-	-	-	-	-	-	-
+UUUCCUAGCCCGCCCAUUCCUA	miRNA_50	UUCCUAG	490	car-mir482a-known, car-mir482b-known, car-mir482c-known	-	car-mirn5572, car-mirn5573	cca-mirn35	cca-mir482a-2-3p	-	-	-	cca-mir482	-	-	-
+AUUCCUCGUGUUGCACCCCU	miRNA_175	UUCCUCG	491	-	-	car-mirn34a	-	-	-	-	-	-	-	-	-
+AUUCGAACCCUGGUCCUUUGG	miRNA_108	UUCGAAC	492	car-mirn11-novel	-	-	-	-	-	-	-	-	-	-	-
+UUUCUUAAAACAAACUUUUU	miRNA_367	UUCUUAA	493	-	-	-	-	cca-mir1435-3p	-	-	-	-	-	-	-
+UUUGAAAUUGAAUAAGUGGUG	miRNA_279	UUGAAAU	494	-	-	-	-	cca-mir7822-3p	-	-	-	-	-	-	-
+UUUGAACCCAUGAUCUCCCACC	miRNA_70	UUGAACC	495	car-mirn2a-novel, car-mirn2b-novel	-	-	-	-	-	-	-	-	-	-	-
+AUUGAACCGCACCAAUAUCCC	miRNA_421	UUGAACC	495	-	-	-	-	cca-mir171-13-3p	-	-	-	-	-	-	-
+UUUGAACUUUUGUAAUGGUUCUCA	miRNA_278	UUGAACU	496	-	-	-	-	cca-mir7743-5p	-	-	-	-	-	-	-
+UUUGACUUUCUGAAUUUAGGG	miRNA_459	UUGACUU	497	-	-	-	-	-	car-mir5634	-	-	-	-	-	-
+CUUGAGAGAGAGACCACAGAGA	miRNA_493	UUGAGAG	498	-	-	-	-	-	car-mir2936	-	-	-	-	-	-
+UUUGAUAAAACUGAAUCUGAAUUC	miRNA_656	UUGAUAA	499	-	-	-	-	-	-	-	-	cca-mirseq_130	-	-	-
+UUUGAUUGUGAUGGAUGACGU	miRNA_189	UUGAUUG	500	-	-	-	cca-mirn21	-	-	-	-	-	-	-	-
+CUUGAUUGAUUCAAUUGAUUU	miRNA_363	UUGAUUG	500	-	-	-	-	cca-mir1078-5p	-	-	-	-	-	-	-
+UUUGAUUUCAGGCUGUUCCAUUC	miRNA_525	UUGAUUU	501	-	-	-	-	-	-	-	-	cca-mirseq_131	-	-	-
+AUUGGACUGAAGGGAGCUCCC	miRNA_687	UUGGACU	502	-	-	-	-	-	-	-	-	-	-	car-mir319	-
+CUUGGACUGAAGGGAGCUCCCU	miRNA_3	UUGGACU	502	car-mir319a-probable, car-mir319b-probable, car-mir319c-probable, car-mir319d-probable, car-mir319e-probable, car-mir319f-probable, car-mir319g-probable, car-mir319h-probable, car-mir319i-probable	-	-	-	-	-	-	-	-	-	-	-
+AUUGGACUGAAGGGAGCUCC	miRNA_124	UUGGACU	502	-	cca-mir319b-probable	-	cca-mir159e	-	-	-	-	-	-	-	-
+CUUGGACUGAAGGGAGCUCCC	miRNA_413	UUGGACU	502	-	-	-	-	cca-mir319c-2-3p	-	-	-	-	-	-	-
+CUUGGACUGAAGGGAGCUCC	miRNA_409	UUGGACU	502	-	-	-	-	cca-mir319a-2-3p	-	-	-	-	-	-	-
+UUUGGACUGAAGGGAGCUCUA	miRNA_678	UUGGACU	502	-	-	-	-	-	-	-	-	-	car-mir159d, cca-mir159d	-	-
+CUUGGAUUGAAGGGAGCUCUA	miRNA_677	UUGGAUU	503	-	-	-	-	-	-	-	-	-	car-mir159c, cca-mir159c	-	-
+UUUGGAUUGAAGGGAGCUCUU	miRNA_676	UUGGAUU	503	-	-	-	-	-	-	-	-	-	car-mir159b, cca-mir159b	-	-
+UUUGGAUUUUGGUCAUUUAAG	miRNA_296	UUGGAUU	503	-	-	-	-	cca-mir9559-5p	-	-	-	-	-	-	-
+AUUGGAUUGGCAUAGAAAACAUGU	miRNA_573	UUGGAUU	503	-	-	-	-	-	-	-	-	cca-mirseq_70	-	-	-
+UUUGGAUUGAAAGGAGCUCU	miRNA_697	UUGGAUU	503	-	-	-	-	-	-	-	-	-	-	-	car-mir159a-3p
+UUUGGAUUGAAGGGAGCUCUA	miRNA_44	UUGGAUU	503	car-mir159a-known, car-mir159b-known, car-mir159c-known	cca-mir159-known	-	cca-mir159a	cca-mir159a-3p	-	-	-	cca-mir159	car-mir159a, cca-mir159a	-	-
+AUUGGCAUGCUUGUAGACGGU	miRNA_187	UUGGCAU	504	-	-	-	cca-mirn1, cca-mirn3	-	-	-	-	-	-	-	-
+AUUGGGUGCAGCGCAGAUGAA	miRNA_265	UUGGGUG	505	-	-	-	-	cca-mir397a-3-5p	-	-	-	-	-	-	-
+UUUGUCAUAGGAUUACAUAUA	miRNA_362	UUGUCAU	506	-	-	-	-	cca-mir1060-5p	-	-	-	-	-	-	-
+UUUGUCGACUUAUUUCAAGAAAAU	miRNA_535	UUGUCGA	507	-	-	-	-	-	-	-	-	cca-mirseq_132	-	-	-
+UUUGUGACAUAAAGGUGCUUC	miRNA_306	UUGUGAC	508	-	-	-	-	cca-mir5013-5p	-	-	-	-	-	-	-
+UUUGUUUUUAUGUUAUUUCGUACU	miRNA_449	UUGUUUU	509	-	-	-	-	cca-mir9773-5p	-	-	-	-	-	-	-
+UUUGUUUUUGUCCAAAAUUUCA	miRNA_274	UUGUUUU	509	-	-	-	-	cca-mir7504a-3p	-	-	-	-	-	-	-
+CUUGUUUUUCUCCUUUAUCUCU	miRNA_395	UUGUUUU	509	-	-	-	-	cca-mir2275d-2-3p	-	-	-	-	-	-	-
+GUUGUUUUACCUAUUCCACUCAUU	miRNA_368	UUGUUUU	509	-	-	-	-	cca-mir1510b-3p	-	-	-	-	-	-	-
+UUUUGAAUUAUGCGAAUUUGG	miRNA_277	UUUGAAU	510	-	-	-	-	cca-mir7696c-3p	-	-	-	-	-	-	-
+UUUUGCACAAGCCAUCCAAC	miRNA_80	UUUGCAC	511	car-mirn8a-novel, car-mirn8b-novel	-	car-mirn5552	cca-mirn39	-	-	-	-	cca-mirseq_133	-	-	-
+AUUUGCAGCAAUCUGAUCUUC	miRNA_463	UUUGCAG	512	-	-	-	-	-	car-mir5725	-	-	-	-	-	-
+GUUUGGAAUGUUAGCUGUGGC	miRNA_462	UUUGGAA	513	-	-	-	-	-	car-mir5717	-	-	-	-	-	-
+UUUUGGAAAUUUGUAAUUACU	miRNA_237	UUUGGAA	513	-	-	-	-	cca-mir426-1-5p	-	-	-	-	-	-	-
+UUUUGGAAAUUUCUCCAUACA	miRNA_235	UUUGGAA	513	-	-	-	-	cca-mir426-2-5p	-	-	-	-	-	-	-
+AUUUGUAAGGGACGUAAAAUUAC	miRNA_575	UUUGUAA	514	-	-	-	-	-	-	-	-	cca-mirseq_71	-	-	-
+AUUUGUAGUGUUCAAAUAGAGCUU	miRNA_418	UUUGUAG	515	-	-	-	-	cca-mir1878-3p	-	-	-	-	-	-	-
+UUUUGUCCGAUUUAAAUAUGAGUU	miRNA_657	UUUGUCC	516	-	-	-	-	-	-	-	-	cca-mirseq_134	-	-	-
+GUUUGUGCGUGAAUCUAACGC	miRNA_215	UUUGUGC	517	-	-	-	-	cca-mir403-5p, cca-mir403a-5p	-	-	-	-	-	-	-
+UUUUGUUGGUGAUCAUCUAAGG	miRNA_271	UUUGUUG	518	-	-	-	-	cca-mir827-5p	-	-	-	-	-	-	-
+CUUUGUUGAGGGUUAUCUGA	miRNA_624	UUUGUUG	518	-	-	-	-	-	-	-	-	cca-mir827	-	-	-
+CUUUUUCUCUCUAUCUUCAUU	miRNA_627	UUUUUCU	519	-	-	-	-	-	-	-	-	cca-mir854	-	-	-

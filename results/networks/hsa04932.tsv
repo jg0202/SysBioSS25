@@ -1,0 +1,11 @@
+coffee miRNA	seed-conserved human miRNA	KEGG target gene
+miRNA_531	hsa-miR-138-5p	CEBPA
+miRNA_80	hsa-miR-507	LEPR
+miRNA_595	hsa-miR-4473	RXRA
+miRNA_713	hsa-miR-107	IL6
+miRNA_531	hsa-miR-138-5p	MAP3K11
+miRNA_713	hsa-miR-107	IKBKB
+miRNA_712	hsa-miR-338-3p	CYCS
+miRNA_712	hsa-miR-338-3p	EIF2S1
+miRNA_713	hsa-miR-107	IRS1
+miRNA_713	hsa-miR-107	MLXIP

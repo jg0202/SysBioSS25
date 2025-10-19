@@ -1,0 +1,8 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+TCGA_data/*
+human_miRNA_data/mirtarbase.isar.homo_sapiens.grch38.p14_ensembl-113.tsv
+results/gene_targets.tsv
